@@ -8,33 +8,30 @@ const html = `<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Muhammad Mirza Aqmal Raziq | Software &amp; IT Systems Portfolio</title>
+  <title>Muhammad Mirza Aqmal Raziq | Software, Edge AI &amp; IT Systems Specialist</title>
   <meta
     name="description"
-    content="Muhammad Mirza Aqmal Raziq bin Mirza Affzard — Final year Diploma Teknologi Komputeran student at KVPJB (CGPA 3.98 • SKM Level 3 S103882102). Seeking 5-Month IT Internship (Feb–June 2027)."
+    content="Muhammad Mirza Aqmal Raziq bin Mirza Affzard — Final year Diploma Teknologi Komputeran student at KVPJB (CGPA 3.98). SKM Level 3 Certified in Application Development. Available for 5-Month OJT Internship (Feb - June 2027)."
   />
+  <meta name="theme-color" content="#f97316" />
+
+  <!-- Preconnect for Clean Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
   <link rel="icon" type="image/png" href="./icon/32x32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icon/180x180.png" />
-  <meta name="theme-color" content="#090d16" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Muhammad Mirza Aqmal Raziq – Portfolio" />
-  <meta property="og:description" content="Final year Diploma Teknologi Komputeran at KVPJB (CGPA 3.98 • SKM Level 3 S103882102). Seeking 5-Month IT Internship (Feb–June 2027)." />
-  <meta property="og:image" content="./images/mirza-title.png" />
+  <meta property="og:title" content="Muhammad Mirza Aqmal Raziq – Software &amp; IT Systems Portfolio" />
+  <meta property="og:description" content="Final-year student at KVPJB (CGPA 3.98, SKM Level 3 S103882102). Practical edge vision, IoT, and full-stack software engineering." />
   <meta property="og:type" content="website" />
 
-  <!-- Google Fonts: Inter & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- 3D WebGL Workstation Bundle (Interactive Retro Computer) -->
-  <script type="module" crossorigin src="./assets/index-UlS8cB25.js"></script>
-
   <style>
-    /* ============================================================ */
-    /* RETRO WEBFONTS (For authentic 8-bit titles & terminal)       */
-    /* ============================================================ */
     @font-face {
       font-family: 'public-pixel';
       src: url('data:font/woff;charset=utf-8;base64,${ppWoff}') format('woff'),
@@ -52,10 +49,6 @@ const html = `<!DOCTYPE html>
       font-display: swap;
     }
 
-    /* ============================================================ */
-    /* DESIGN SYSTEM: WARM OBSIDIAN & PHOSPHOR ORANGE               */
-    /* Human-crafted, highly readable, retro-modern aesthetic       */
-    /* ============================================================ */
     :root {
       --bg-dark: #080b12;
       --bg-surface: #0e1422;
@@ -69,69 +62,71 @@ const html = `<!DOCTYPE html>
       --orange-glow: rgba(249, 115, 22, 0.35);
       --orange-subtle: rgba(249, 115, 22, 0.12);
       --border-accent: rgba(249, 115, 22, 0.28);
-      --border-accent-strong: rgba(249, 115, 22, 0.65);
+      --border-subtle: rgba(255, 255, 255, 0.08);
 
-      --cream: #fed7aa;
-      --slate-100: #f1f5f9;
+      --cream: #fff7ed;
       --slate-200: #e2e8f0;
       --slate-300: #cbd5e1;
       --slate-400: #94a3b8;
       --slate-500: #64748b;
-      --slate-800: #1e293b;
 
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
       --font-pixel: 'public-pixel', monospace;
-      --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      --radius-card: 14px;
+      --radius-sm: 8px;
     }
 
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
     }
 
     html {
       scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: #f8fafc;
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
       background-color: var(--bg-dark);
-      background-image: 
-        radial-gradient(circle at 50% 0%, rgba(249, 115, 22, 0.12) 0%, transparent 60%),
-        radial-gradient(circle at 85% 25%, rgba(234, 88, 12, 0.06) 0%, transparent 40%),
-        linear-gradient(rgba(249, 115, 22, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(249, 115, 22, 0.025) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
-      color: var(--slate-200);
-      font-family: var(--font-sans);
-      font-size: 16px;
-      line-height: 1.7;
       overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      position: relative;
+      font-family: var(--font-body);
     }
 
-    ::selection {
-      background: var(--orange-bright);
-      color: #000;
+    /* Subtle grid background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 36px 36px;
+      pointer-events: none;
+      z-index: 1;
     }
 
-    /* ============================================================ */
-    /* 3D WEBGL WORKSTATION CANVAS                                  */
-    /* ============================================================ */
+    /* 3D WebGL Canvas */
     canvas.webgl {
       position: fixed;
       top: 0;
       left: 0;
-      right: 0;
-      bottom: 0;
       width: 100vw;
       height: 100vh;
+      z-index: 0;
+      display: block;
       outline: none;
-      z-index: 1;
       pointer-events: all;
-    }
-    canvas.webgl:active {
-      cursor: grabbing;
     }
 
     #textarea {
@@ -141,18 +136,17 @@ const html = `<!DOCTYPE html>
       outline: none;
       z-index: -1;
       opacity: 0;
+      pointer-events: none;
     }
 
-    /* ============================================================ */
-    /* RETRO BOOTLOADER SCREEN                                      */
-    /* ============================================================ */
+    /* Loading Screen */
     #loading {
       color: var(--cream);
       background-color: #080b12;
       position: fixed;
       top: 0; bottom: 0; left: 0; right: 0;
       padding: 10vw 6vw;
-      z-index: 9999;
+      z-index: 99999;
       transition: opacity 0.5s ease;
       display: flex;
       flex-direction: column;
@@ -167,7 +161,7 @@ const html = `<!DOCTYPE html>
     }
     #loading h2 {
       font-family: var(--font-pixel);
-      font-size: 1.4rem;
+      font-size: 1.3rem;
       color: var(--orange-bright);
       margin: 0;
       letter-spacing: 0.5px;
@@ -175,72 +169,43 @@ const html = `<!DOCTYPE html>
     #loading-bar {
       position: relative;
       width: 100%;
-      height: 48px;
-      border: dashed 2px var(--orange);
-      box-shadow: 2px 2px 0px #000, 6px 6px 0px rgba(249, 115, 22, 0.4);
+      height: 38px;
+      border: 1px solid var(--orange-bright);
       background-color: #04060a;
+      border-radius: 6px;
+      overflow: hidden;
     }
     #loading-bar-progress {
       position: absolute;
-      top: 3px; bottom: 3px; left: 3px; right: 3px;
+      top: 0; bottom: 0; left: 0; width: 100%;
       background: linear-gradient(90deg, #ea580c, #ff7a00);
-      transform: scaleX(0);
       transform-origin: left;
-      transition: transform 0.2s;
+      transform: scaleX(0);
+      transition: transform 0.15s ease;
     }
     #loading-items {
-      height: 32px;
       font-family: var(--font-mono);
-      font-size: 13.5px;
-      color: var(--cream);
-      overflow: hidden;
-      white-space: nowrap;
-      text-overflow: ellipsis;
+      font-size: 13px;
+      color: var(--slate-400);
+      min-height: 24px;
     }
 
-    /* Offline / Non-WebGL Fallback Hero */
-    #hero-backup {
-      display: none;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      gap: 16px;
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      min-height: 100vh;
-      width: min(94vw, 1280px);
-      margin: auto;
-      z-index: 0;
-      padding: 100px 16px 40px;
-      text-align: center;
-    }
-    .hero-offline-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 14px;
-      box-shadow: 0 12px 36px rgba(0,0,0,0.5);
-      padding: 36px;
-      max-width: 720px;
-    }
-
-    /* ============================================================ */
-    /* SLEEK PERMANENT HUD NAVBAR                                   */
-    /* ============================================================ */
-    nav.hud-navbar {
+    /* Permanent Top HUD Navigation Bar */
+    .hud-navbar {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
       height: 64px;
-      z-index: 1000;
-      background: rgba(8, 11, 18, 0.88);
+      background: rgba(8, 11, 18, 0.9);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(249, 115, 22, 0.22);
+      border-bottom: 1px solid rgba(249, 115, 22, 0.2);
+      z-index: 9999;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 32px;
+      padding: 0 24px;
       transition: all 0.25s ease;
     }
 
@@ -249,29 +214,31 @@ const html = `<!DOCTYPE html>
       align-items: center;
       gap: 12px;
       text-decoration: none;
-      color: inherit;
+      color: #fff;
+      flex-shrink: 0;
     }
+
     .brand-avatar {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
-      border: 1px solid var(--orange);
-      overflow: hidden;
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
       background: #000;
+      border: 1px solid var(--orange-bright);
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 0 10px rgba(249, 115, 22, 0.3);
     }
     .brand-avatar img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      filter: contrast(120%) brightness(95%);
     }
+
     .brand-info {
       display: flex;
       flex-direction: column;
-      gap: 2px;
     }
     .brand-title {
       font-family: var(--font-pixel);
@@ -280,40 +247,46 @@ const html = `<!DOCTYPE html>
       letter-spacing: 0.5px;
     }
     .brand-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
       font-family: var(--font-mono);
       font-size: 11px;
-      color: var(--slate-300);
+      color: #10b981;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
     .status-dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
-      background-color: #22c55e;
-      box-shadow: 0 0 8px #22c55e;
-      animation: pulseGreen 2s infinite;
+      background: #10b981;
+      box-shadow: 0 0 8px #10b981;
+      animation: pulse-dot 2s infinite ease-in-out;
     }
-    @keyframes pulseGreen {
+    @keyframes pulse-dot {
       0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.85); }
+      50% { opacity: 0.4; transform: scale(0.85); }
     }
 
     .nav-sections {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 18px;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
     }
+    .nav-sections::-webkit-scrollbar { display: none; }
+
     .nav-sec-link {
       color: var(--slate-300);
       text-decoration: none;
-      font-size: 14px;
+      font-family: var(--font-body);
+      font-size: 13.5px;
       font-weight: 500;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
       transition: all 0.2s ease;
       position: relative;
-      padding: 6px 4px;
+      padding: 6px 2px;
     }
     .nav-sec-link:hover, .nav-sec-link.active {
       color: var(--orange-bright);
@@ -321,86 +294,92 @@ const html = `<!DOCTYPE html>
     .nav-sec-link.active::after {
       content: '';
       position: absolute;
-      bottom: -4px;
+      bottom: 0;
       left: 0;
       right: 0;
       height: 2px;
       background: var(--orange-bright);
-      box-shadow: 0 0 8px var(--orange-bright);
-      border-radius: 2px;
+      box-shadow: 0 0 6px var(--orange-bright);
     }
 
     .nav-actions {
       display: flex;
       align-items: center;
       gap: 10px;
+      flex-shrink: 0;
     }
 
-    /* Tactile Buttons */
+    /* Buttons */
     .btn {
-      position: relative;
-      font-family: var(--font-sans);
-      font-size: 14px;
-      font-weight: 600;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 9px 20px;
-      background: linear-gradient(135deg, #f97316, #ea580c);
-      color: #000;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 8px;
-      cursor: pointer;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 13.5px;
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
       text-decoration: none;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1px solid var(--orange-bright);
+      background: var(--orange-bright);
+      color: #000;
+      box-shadow: 0 2px 10px rgba(249, 115, 22, 0.3);
     }
     .btn:hover {
-      background: linear-gradient(135deg, #ff7a00, #f97316);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(249, 115, 22, 0.5);
+      background: #fb923c;
+      border-color: #fb923c;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(249, 115, 22, 0.45);
       color: #000;
-    }
-    .btn:active {
-      transform: translateY(0);
-      box-shadow: 0 2px 8px rgba(249, 115, 22, 0.4);
     }
     .btn.secondary {
       background: rgba(255, 255, 255, 0.05);
-      color: var(--slate-200);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-color: var(--border-subtle);
+      color: #f1f5f9;
       box-shadow: none;
     }
     .btn.secondary:hover {
-      background: rgba(249, 115, 22, 0.12);
-      border-color: var(--orange);
-      color: var(--orange-light);
-      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(249, 115, 22, 0.5);
+      color: var(--orange-bright);
+      transform: translateY(-1px);
     }
     .btn.nav-small {
-      padding: 6px 14px;
-      font-size: 13px;
-      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 12.5px;
     }
 
-    @media (max-width: 900px) {
-      .nav-sections { display: none; }
-      nav.hud-navbar { padding: 0 16px; }
+    /* Hero Fallback Container */
+    #hero-backup {
+      display: none;
+      position: relative;
+      min-height: 100vh;
+      width: 100%;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 24px;
+      z-index: 1;
+      text-align: center;
     }
-    @media (max-width: 600px) {
-      .btn.nav-small.hide-mobile { display: none; }
+    .hero-card {
+      max-width: 680px;
+      background: rgba(14, 20, 34, 0.95);
+      border: 1px solid var(--border-accent);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
     }
 
-    /* ============================================================ */
-    /* FULL-WIDTH EXPANSIVE CONTENT CONTAINER                       */
-    /* ============================================================ */
+    /* Main Solid Content Layer */
     main {
       position: relative;
       z-index: 10;
-      margin-top: 100vh; /* Scrolled past 3D workstation hero */
+      margin-top: 100vh;
       width: 100%;
-      background: #090b10;
+      background: #080b12;
       border-top: 1px solid rgba(249, 115, 22, 0.25);
       box-shadow: 0 -30px 60px rgba(0, 0, 0, 0.95);
     }
@@ -432,176 +411,219 @@ const html = `<!DOCTYPE html>
       background: rgba(249, 115, 22, 0.1);
       border: 1px solid rgba(249, 115, 22, 0.25);
       padding: 6px 14px;
-      border-radius: 6px;
-      margin-bottom: 12px;
+      border-radius: 20px;
+      margin-bottom: 14px;
       letter-spacing: 0.5px;
     }
     .section-title {
-      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
-      font-weight: 700;
+      font-family: var(--font-body);
+      font-size: clamp(26px, 3.8vw, 38px);
+      font-weight: 800;
       color: #fff;
-      letter-spacing: -0.02em;
       line-height: 1.25;
-      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
     }
     .section-desc {
+      font-family: var(--font-body);
       font-size: 16.5px;
-      color: var(--slate-400);
-      max-width: 720px;
+      color: var(--slate-300);
+      max-width: 780px;
       line-height: 1.6;
     }
 
-    /* ============================================================ */
-    /* ABOUT ME (Widescreen 2-Column Dossier)                       */
-    /* ============================================================ */
-    .about-grid-wide {
+    /* About Section Layout */
+    .about-split-grid {
       display: grid;
-      grid-template-columns: 360px 1fr;
-      gap: 28px;
-      align-items: stretch;
+      grid-template-columns: 340px 1fr;
+      gap: 36px;
+      align-items: start;
     }
 
-    .about-sidebar-card {
+    .profile-card-sticky {
       background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 14px;
-      padding: 32px 24px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
       display: flex;
       flex-direction: column;
       align-items: center;
-      text-align: center;
-      gap: 20px;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-      backdrop-filter: blur(12px);
     }
-    .avatar-frame-large {
-      width: 180px;
-      height: 180px;
+    .profile-frame {
+      width: 160px;
+      height: 160px;
       border-radius: 12px;
-      border: 2px solid var(--orange);
-      overflow: hidden;
       background: #000;
-      box-shadow: 0 0 20px rgba(249, 115, 22, 0.35);
+      border: 2px solid var(--orange-bright);
+      overflow: hidden;
+      margin-bottom: 18px;
+      box-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
     }
-    .avatar-frame-large img {
+    .profile-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      filter: contrast(125%) brightness(95%);
     }
-
-    .ojt-pill-box {
-      background: rgba(34, 197, 94, 0.08);
-      border: 1px solid rgba(34, 197, 94, 0.28);
-      border-radius: 8px;
-      padding: 12px 16px;
+    .profile-name {
+      font-family: var(--font-body);
+      font-size: 19px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+      line-height: 1.3;
+    }
+    .profile-role {
+      font-family: var(--font-pixel);
+      font-size: 10px;
+      color: var(--orange-bright);
+      margin-bottom: 6px;
+      letter-spacing: 0.5px;
+    }
+    .profile-school {
+      font-family: var(--font-body);
       font-size: 13.5px;
-      color: #86efac;
-      width: 100%;
-      line-height: 1.5;
-    }
-
-    .about-main-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 14px;
-      padding: 36px 36px 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 26px;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-      backdrop-filter: blur(12px);
-    }
-    .about-bio-text {
-      color: var(--slate-300);
-      font-size: 16.5px;
-      line-height: 1.75;
+      color: var(--slate-400);
       margin-bottom: 16px;
     }
-    .about-bio-text strong {
+    .profile-status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 12.5px;
+      color: #10b981;
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+
+    .about-narrative-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 36px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+    .about-narrative-card h3 {
+      font-family: var(--font-body);
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 16px;
+    }
+    .about-narrative-card p {
+      font-family: var(--font-body);
+      font-size: 16px;
+      color: var(--slate-300);
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+    .about-narrative-card p strong {
       color: #fff;
     }
 
-    /* 4 Grand KPI Metric Boxes */
-    .kpi-retro-grid {
+    /* KPI Highlights */
+    .kpi-row {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 16px;
+      margin-top: 28px;
     }
-    .kpi-retro-box {
-      background: rgba(14, 20, 34, 0.7);
-      border: 1px solid rgba(249, 115, 22, 0.2);
-      border-radius: 10px;
-      padding: 18px 14px;
+    .kpi-tile {
+      background: rgba(8, 12, 20, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: var(--radius-sm);
+      padding: 16px 12px;
       text-align: center;
       transition: all 0.2s ease;
     }
-    .kpi-retro-box:hover {
-      border-color: var(--orange);
+    .kpi-tile:hover {
+      border-color: var(--orange-glow);
       transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(249, 115, 22, 0.15);
     }
-    .kpi-retro-num {
+    .kpi-value {
       font-family: var(--font-pixel);
-      font-size: 1.35rem;
+      font-size: 18px;
       color: var(--orange-bright);
       margin-bottom: 6px;
-      text-shadow: 0 0 12px rgba(249, 115, 22, 0.4);
     }
-    .kpi-retro-label {
-      font-size: 13px;
-      font-weight: 700;
+    .kpi-label {
+      font-family: var(--font-body);
+      font-size: 11.5px;
+      font-weight: 600;
       color: #fff;
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
-    .kpi-retro-sub {
-      font-size: 11.5px;
+    .kpi-sub {
+      font-family: var(--font-body);
+      font-size: 11px;
       color: var(--slate-400);
       margin-top: 2px;
-      font-family: var(--font-mono);
     }
 
-    /* Live Personal Status Bar */
-    .live-status-card {
-      background: rgba(249, 115, 22, 0.06);
-      border: 1px solid rgba(249, 115, 22, 0.2);
-      border-radius: 8px;
-      padding: 14px 20px;
+    /* Quick Fact Matrix */
+    .quick-matrix-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .matrix-item {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 12px;
-      font-size: 14px;
-      color: var(--cream);
+    }
+    .matrix-icon {
+      font-size: 18px;
+      line-height: 1.2;
+    }
+    .matrix-content {
+      display: flex;
+      flex-direction: column;
+    }
+    .matrix-label {
+      font-family: var(--font-pixel);
+      font-size: 9.5px;
+      color: var(--orange-bright);
+      letter-spacing: 0.4px;
+      margin-bottom: 2px;
+    }
+    .matrix-value {
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: #f1f5f9;
+      line-height: 1.45;
     }
 
-    @media (max-width: 960px) {
-      .about-grid-wide { grid-template-columns: 1fr; }
-      .kpi-retro-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    /* ============================================================ */
-    /* FEATURED PROJECTS (Widescreen 2-Column Cards)                */
-    /* ============================================================ */
+    /* Project Cards */
     .project-card-wide {
       background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 14px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
       padding: 36px;
+      margin-bottom: 36px;
+      backdrop-filter: blur(12px);
+      transition: all 0.25s ease;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1fr 400px;
       gap: 36px;
       align-items: center;
-      margin-bottom: 32px;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-      backdrop-filter: blur(12px);
-      transition: border-color 0.25s ease, transform 0.25s ease;
     }
     .project-card-wide:hover {
-      border-color: var(--border-accent-strong);
-      transform: translateY(-2px);
+      border-color: rgba(249, 115, 22, 0.4);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
     }
-
     .project-header-row {
       display: flex;
       align-items: center;
@@ -611,13 +633,13 @@ const html = `<!DOCTYPE html>
       gap: 8px;
     }
     .project-category-chip {
-      font-family: var(--font-mono);
-      font-size: 12px;
+      font-family: var(--font-pixel);
+      font-size: 9.5px;
       color: var(--orange-bright);
       background: rgba(249, 115, 22, 0.1);
+      border: 1px solid rgba(249, 115, 22, 0.25);
       padding: 4px 10px;
-      border-radius: 6px;
-      border: 1px solid rgba(249, 115, 22, 0.2);
+      border-radius: 4px;
     }
     .project-year-badge {
       font-family: var(--font-mono);
@@ -625,444 +647,703 @@ const html = `<!DOCTYPE html>
       color: var(--slate-400);
     }
     .project-main-title {
-      font-size: 1.45rem;
+      font-family: var(--font-body);
+      font-size: 22px;
       font-weight: 700;
       color: #fff;
       margin-bottom: 14px;
       line-height: 1.3;
     }
     .project-story-p {
+      font-family: var(--font-body);
+      font-size: 15px;
       color: var(--slate-300);
-      font-size: 15.5px;
-      line-height: 1.7;
+      line-height: 1.65;
       margin-bottom: 14px;
     }
-    .project-story-p strong {
-      color: #fff;
-    }
-
     .project-takeaway-box {
-      background: rgba(249, 115, 22, 0.05);
-      border-left: 3px solid var(--orange);
-      padding: 10px 14px;
-      border-radius: 0 6px 6px 0;
-      font-size: 14px;
-      color: var(--cream);
-      margin: 14px 0;
+      font-family: var(--font-body);
+      background: rgba(249, 115, 22, 0.08);
+      border-left: 3px solid var(--orange-bright);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      font-size: 13.5px;
+      color: #fed7aa;
+      margin-bottom: 16px;
       line-height: 1.5;
     }
-
-    .retro-tags-list {
+    .tech-pill-list {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      list-style: none;
-      margin: 16px 0 20px;
+      margin-bottom: 18px;
     }
-    .retro-tags-list li {
+    .tech-pill {
       font-family: var(--font-mono);
       font-size: 12px;
-      background: rgba(255, 255, 255, 0.04);
       color: var(--slate-300);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       padding: 4px 10px;
       border-radius: 6px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .project-card-image {
-      position: relative;
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid rgba(249, 115, 22, 0.3);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
-      background: #000;
+    /* Architecture Flow Box */
+    .arch-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: rgba(5, 7, 10, 0.9);
+      border: 1px solid rgba(249, 115, 22, 0.25);
+      border-radius: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--slate-300);
+      overflow-x: auto;
+      white-space: pre;
+      line-height: 1.45;
     }
-    .project-card-image img {
+    .arch-box-title {
+      font-family: var(--font-pixel);
+      font-size: 9px;
+      color: var(--orange-bright);
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .project-preview-frame {
+      width: 100%;
+      height: 250px;
+      background: #000;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+    .project-preview-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      display: block;
-      transition: transform 0.4s ease;
+      transition: transform 0.3s ease;
     }
-    .project-card-wide:hover .project-card-image img {
+    .project-card-wide:hover .project-preview-frame img {
       transform: scale(1.02);
     }
 
-    .collapse-toggle-btn {
-      background: none;
-      border: none;
-      color: var(--orange-bright);
-      font-family: var(--font-mono);
-      font-size: 13px;
-      cursor: pointer;
-      padding: 6px 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      text-decoration: underline;
-    }
-    .collapse-content {
-      display: none;
-      margin-top: 12px;
-      padding: 14px;
-      background: rgba(8, 11, 18, 0.8);
+    /* Collapsible Tech Deep Dive */
+    details.tech-drawer {
+      background: rgba(10, 14, 22, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.06);
       border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      font-size: 14px;
-      color: var(--slate-300);
+      overflow: hidden;
+      margin-top: 12px;
     }
-    .collapse-content.show {
-      display: block;
-    }
-    .collapse-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    @media (max-width: 960px) {
-      .project-card-wide {
-        grid-template-columns: 1fr;
-        padding: 24px;
-      }
-    }
-
-    /* ============================================================ */
-    /* SKILLS & TOOLBOX (4-Column Bento Grid)                       */
-    /* ============================================================ */
-    .skills-grid-wide {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-    .skill-card-column {
-      background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 12px;
-      padding: 24px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
-      backdrop-filter: blur(10px);
-    }
-    .skills-col-title {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      border-bottom: 1px solid rgba(249, 115, 22, 0.2);
-      padding-bottom: 10px;
-    }
-    .skills-pills-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .skill-chip {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      padding: 7px 12px;
-      border-radius: 6px;
-      font-size: 13.5px;
-      color: var(--slate-200);
+    details.tech-drawer summary {
+      padding: 10px 14px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--orange-bright);
+      cursor: pointer;
+      user-select: none;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      transition: all 0.2s ease;
     }
-    .skill-chip:hover {
-      background: rgba(249, 115, 22, 0.1);
+    details.tech-drawer summary:hover {
+      background: rgba(249, 115, 22, 0.05);
+    }
+    details.tech-drawer .drawer-content {
+      padding: 14px 16px;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--slate-300);
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    details.tech-drawer .drawer-content ul {
+      margin-left: 20px;
+      margin-top: 8px;
+    }
+
+    /* Skills Grid */
+    .skills-quad-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .skill-quad-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      backdrop-filter: blur(12px);
+      transition: all 0.25s ease;
+    }
+    .skill-quad-card:hover {
       border-color: rgba(249, 115, 22, 0.4);
+      transform: translateY(-2px);
+    }
+    .skill-quad-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .skill-icon-bubble {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: rgba(249, 115, 22, 0.12);
+      border: 1px solid rgba(249, 115, 22, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+    .skill-quad-title {
+      font-family: var(--font-body);
+      font-size: 17px;
+      font-weight: 700;
       color: #fff;
     }
+    .skill-quad-desc {
+      font-family: var(--font-body);
+      font-size: 13px;
+      color: var(--slate-400);
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+    .skill-chip-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .skill-chip-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--slate-200);
+    }
     .skill-chip-tag {
-      font-size: 10.5px;
       font-family: var(--font-mono);
+      font-size: 11px;
       color: var(--orange-bright);
     }
 
-    @media (max-width: 1080px) {
-      .skills-grid-wide { grid-template-columns: repeat(2, 1fr); }
+    /* Certificates Grid */
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+      margin-top: 24px;
     }
-    @media (max-width: 580px) {
-      .skills-grid-wide { grid-template-columns: 1fr; }
+    .cert-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.25s ease;
+    }
+    .cert-card:hover {
+      border-color: rgba(249, 115, 22, 0.45);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(249, 115, 22, 0.12);
+    }
+    .cert-card-img {
+      height: 190px;
+      background: #040608;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+      position: relative;
+    }
+    .cert-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: transform 0.3s ease;
+    }
+    .cert-card:hover .cert-card-img img {
+      transform: scale(1.03);
+    }
+    .cert-card-content {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 14px;
+    }
+    .cert-issuer {
+      font-family: var(--font-pixel);
+      font-size: 9.5px;
+      color: var(--orange-bright);
+      letter-spacing: 0.4px;
+    }
+    .cert-title {
+      font-family: var(--font-body);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.35;
+      margin-top: 4px;
+    }
+    .cert-desc {
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--slate-300);
+      line-height: 1.55;
+    }
+    .cert-id-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--slate-400);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 4px 8px;
+      border-radius: 4px;
+      display: inline-block;
     }
 
-    /* ============================================================ */
-    /* HONORS & AWARDS (Trophy Showcase)                            */
-    /* ============================================================ */
+    /* Awards Grid */
     .awards-grid-wide {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 24px;
-      margin-bottom: 28px;
+      margin-bottom: 36px;
     }
     .trophy-tile {
       background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 12px;
-      padding: 20px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      backdrop-filter: blur(12px);
+      transition: all 0.25s ease;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-      backdrop-filter: blur(10px);
-      transition: all 0.25s ease;
+      justify-content: space-between;
     }
     .trophy-tile:hover {
-      border-color: var(--orange);
+      border-color: rgba(249, 115, 22, 0.4);
       transform: translateY(-3px);
-      box-shadow: 0 12px 32px rgba(249, 115, 22, 0.2);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
     }
     .trophy-badge-pill {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      font-weight: 700;
+      font-family: var(--font-pixel);
+      font-size: 9.5px;
       color: var(--orange-bright);
-      background: rgba(249, 115, 22, 0.12);
-      border: 1px solid rgba(249, 115, 22, 0.3);
-      padding: 4px 10px;
-      border-radius: 6px;
+      letter-spacing: 0.4px;
+      margin-bottom: 12px;
       display: inline-block;
-      margin-bottom: 10px;
     }
     .trophy-photo-frame {
       width: 100%;
-      height: 240px;
+      height: 220px;
+      background: #000;
       border-radius: 8px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      background: #000;
+      margin-bottom: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
     .trophy-photo-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      display: block;
-      transition: transform 0.35s ease;
+      transition: transform 0.3s ease;
     }
     .trophy-tile:hover .trophy-photo-frame img {
       transform: scale(1.03);
     }
     .trophy-title-text {
-      font-size: 15.5px;
+      font-family: var(--font-body);
+      font-size: 16.5px;
       font-weight: 700;
       color: #fff;
-      line-height: 1.35;
       margin-bottom: 4px;
     }
     .trophy-desc-text {
-      font-size: 13.5px;
+      font-family: var(--font-body);
+      font-size: 13px;
       color: var(--slate-400);
-      line-height: 1.45;
     }
 
-    /* Full-Width SKM 3 Official Certification Banner */
     .cert-banner-wide {
-      background: linear-gradient(135deg, rgba(14, 20, 34, 0.95), rgba(24, 34, 58, 0.95));
+      background: linear-gradient(135deg, rgba(249, 115, 22, 0.12), rgba(16, 21, 31, 0.9));
       border: 1px solid var(--border-accent);
-      border-radius: 12px;
-      padding: 24px 32px;
+      border-radius: var(--radius-card);
+      padding: 30px 36px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 24px;
       flex-wrap: wrap;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
     }
     .cert-badge-tag {
       font-family: var(--font-pixel);
-      font-size: 10.5px;
+      font-size: 10px;
       color: var(--orange-bright);
       margin-bottom: 6px;
     }
     .cert-title-big {
-      font-size: 1.35rem;
-      font-weight: 700;
+      font-family: var(--font-body);
+      font-size: 21px;
+      font-weight: 800;
       color: #fff;
       margin-bottom: 4px;
     }
     .cert-meta-info {
+      font-family: var(--font-body);
       font-size: 14px;
       color: var(--slate-300);
     }
 
-    @media (max-width: 900px) {
-      .awards-grid-wide { grid-template-columns: 1fr; }
-      .cert-banner-wide { flex-direction: column; align-items: flex-start; }
+    /* Vertical Roadmap Timeline */
+    .roadmap-list {
+      position: relative;
+      padding-left: 36px;
+      margin-top: 28px;
+    }
+    .roadmap-list::before {
+      content: '';
+      position: absolute;
+      left: 11px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--orange-bright), rgba(249, 115, 22, 0.2));
+    }
+    .roadmap-node {
+      position: relative;
+      margin-bottom: 36px;
+    }
+    .roadmap-node:last-child {
+      margin-bottom: 0;
+    }
+    .roadmap-marker {
+      position: absolute;
+      left: -36px;
+      top: 4px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #080b12;
+      border: 2px solid var(--orange-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 12px rgba(249, 115, 22, 0.5);
+    }
+    .roadmap-marker-inner {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange-bright);
+    }
+    .roadmap-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 24px 28px;
+      transition: all 0.25s ease;
+    }
+    .roadmap-card:hover {
+      border-color: rgba(249, 115, 22, 0.4);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+    .roadmap-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .roadmap-phase {
+      font-family: var(--font-pixel);
+      font-size: 10px;
+      color: var(--orange-bright);
+    }
+    .roadmap-date {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--slate-400);
+    }
+    .roadmap-title {
+      font-family: var(--font-body);
+      font-size: 17.5px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+    .roadmap-desc {
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      color: var(--slate-300);
+      line-height: 1.6;
+    }
+    .roadmap-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
     }
 
-    /* ============================================================ */
-    /* INTERACTIVE TERMINAL CONSOLE                                 */
-    /* ============================================================ */
-    .terminal-container-wide {
-      background: #090c15;
-      border: 1px solid rgba(249, 115, 22, 0.3);
-      border-radius: 12px;
-      overflow: hidden;
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6);
+    /* Leadership Grid */
+    .leadership-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px;
     }
-    .terminal-topbar {
-      background: #06080e;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 10px 18px;
+    .lead-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .lead-card:hover {
+      border-color: rgba(249, 115, 22, 0.4);
+      transform: translateY(-2px);
+    }
+    .lead-role-tag {
+      font-family: var(--font-pixel);
+      font-size: 9.5px;
+      color: var(--orange-bright);
+    }
+    .lead-title {
+      font-family: var(--font-body);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #fff;
+      margin-top: 2px;
+    }
+    .lead-desc {
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--slate-300);
+      line-height: 1.6;
+    }
+
+    /* Academic Referees Grid */
+    .referees-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 24px;
+    }
+    .referee-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .referee-card:hover {
+      border-color: var(--orange-glow);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 0 18px rgba(249, 115, 22, 0.12);
+    }
+    .referee-badge {
+      font-family: var(--font-pixel);
+      font-size: 9.5px;
+      color: var(--orange-bright);
+    }
+    .referee-name {
+      font-family: var(--font-body);
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin-top: 4px;
+    }
+    .referee-dept {
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--slate-400);
+      margin-top: 2px;
+    }
+    .referee-role {
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--slate-300);
+      line-height: 1.5;
+    }
+
+    /* Terminal Section */
+    .terminal-console-deck {
+      background: #05070a;
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 24px rgba(249, 115, 22, 0.15);
+    }
+    .terminal-header-bar {
+      background: #0e1422;
+      padding: 12px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
     .terminal-dots {
       display: flex;
-      align-items: center;
-      gap: 6px;
+      gap: 8px;
     }
-    .term-dot {
-      width: 10px;
-      height: 10px;
+    .terminal-dot {
+      width: 11px;
+      height: 11px;
       border-radius: 50%;
     }
-    .term-dot.red { background: #ef4444; }
-    .term-dot.yellow { background: #f59e0b; }
-    .term-dot.green { background: #10b981; }
-
+    .terminal-title-center {
+      font-family: var(--font-pixel);
+      font-size: 10px;
+      color: var(--orange-bright);
+      letter-spacing: 0.5px;
+    }
     .terminal-body {
-      padding: 20px 24px;
-      min-height: 180px;
-      max-height: 340px;
-      overflow-y: auto;
+      padding: 24px;
       font-family: var(--font-mono);
       font-size: 13.5px;
-      line-height: 1.6;
-      color: var(--slate-200);
+      color: #fed7aa;
+      min-height: 320px;
+      max-height: 480px;
+      overflow-y: auto;
+      line-height: 1.7;
     }
+    .terminal-quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 20px;
+      background: #080b12;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .cmd-chip {
+      background: rgba(249, 115, 22, 0.1);
+      border: 1px solid rgba(249, 115, 22, 0.3);
+      color: var(--orange-bright);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .cmd-chip:hover {
+      background: var(--orange-bright);
+      color: #000;
+      transform: translateY(-1px);
+    }
+
     .terminal-input-row {
       display: flex;
       align-items: center;
-      padding: 12px 24px;
-      background: #06080e;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 14px 20px;
+      background: #0a0d14;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
       gap: 10px;
     }
-    .term-prompt {
-      font-family: var(--font-mono);
-      font-size: 13px;
+    .terminal-prompt-label {
       color: var(--orange-bright);
+      font-family: var(--font-mono);
+      font-size: 13.5px;
       font-weight: 700;
     }
-    .term-input {
+    .terminal-real-input {
       flex: 1;
       background: transparent;
       border: none;
       outline: none;
       font-family: var(--font-mono);
-      font-size: 13.5px;
-      color: #fff;
-    }
-    .terminal-quick-pills {
-      padding: 12px 24px;
-      background: #04060a;
-      border-top: 1px solid rgba(255, 255, 255, 0.04);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-    .term-pill {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: var(--slate-300);
-      font-family: var(--font-mono);
-      font-size: 12px;
-      padding: 3px 10px;
-      border-radius: 4px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .term-pill:hover {
-      background: rgba(249, 115, 22, 0.15);
-      border-color: var(--orange);
+      font-size: 14px;
       color: #fff;
     }
 
-    /* ============================================================ */
-    /* CONTACT SECTION                                              */
-    /* ============================================================ */
-    .contact-grid-wide {
+    /* Contact Section */
+    .contact-cards-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 20px;
-      margin-bottom: 32px;
+      margin-bottom: 36px;
     }
-    .contact-tile {
+    .contact-card-tactile {
       background: var(--bg-card);
-      border: 1px solid var(--border-accent);
-      border-radius: 12px;
-      padding: 24px 20px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 10px;
-      cursor: pointer;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      padding: 24px;
       text-decoration: none;
-      color: inherit;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 16px;
       transition: all 0.25s ease;
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-      backdrop-filter: blur(10px);
+      cursor: pointer;
     }
-    .contact-tile:hover {
-      border-color: var(--orange);
-      transform: translateY(-3px);
-      box-shadow: 0 10px 28px rgba(249, 115, 22, 0.2);
+    .contact-card-tactile:hover {
+      border-color: rgba(249, 115, 22, 0.5);
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
     }
-    .contact-svg-icon {
-      width: 48px;
-      height: 48px;
+    .contact-icon-box {
+      width: 44px;
+      height: 44px;
       border-radius: 10px;
-      background: rgba(249, 115, 22, 0.1);
+      background: rgba(249, 115, 22, 0.12);
+      border: 1px solid rgba(249, 115, 22, 0.3);
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 4px;
+      font-size: 20px;
+      flex-shrink: 0;
     }
-    .contact-label-small {
-      font-size: 12px;
-      font-weight: 700;
+    .contact-label-micro {
+      font-family: var(--font-pixel);
+      font-size: 9px;
+      color: var(--orange-bright);
       letter-spacing: 0.5px;
-      color: var(--slate-400);
-      text-transform: uppercase;
+      margin-bottom: 2px;
     }
-    .contact-val-main {
-      font-family: var(--font-mono);
-      font-size: 13.5px;
+    .contact-value-main {
+      font-family: var(--font-body);
+      font-size: 15px;
       font-weight: 600;
       color: #fff;
-      word-break: break-all;
-    }
-    .contact-hint-sub {
-      font-size: 12px;
-      color: var(--orange-bright);
     }
 
-    @media (max-width: 900px) {
-      .contact-grid-wide { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 500px) {
-      .contact-grid-wide { grid-template-columns: 1fr; }
+    .downloads-action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      margin-top: 24px;
     }
 
-    /* Toast Notification */
+    /* Toast */
     #toast {
       position: fixed;
       bottom: 24px;
       right: 24px;
-      background: #10b981;
-      color: #fff;
+      background: var(--orange-bright);
+      color: #000;
       padding: 12px 24px;
       border-radius: 8px;
+      font-family: var(--font-body);
       font-weight: 600;
       font-size: 14px;
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
@@ -1081,11 +1362,12 @@ const html = `<!DOCTYPE html>
     footer {
       position: relative;
       z-index: 10;
-      background: #06070a;
+      background: #05070a;
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       padding: 48px 24px;
       text-align: center;
       color: var(--slate-400);
+      font-family: var(--font-body);
       font-size: 14px;
       display: flex;
       flex-direction: column;
@@ -1093,45 +1375,41 @@ const html = `<!DOCTYPE html>
     }
     footer a { color: var(--cream); text-decoration: none; }
     footer a:hover { color: var(--orange-bright); }
+
+    /* Media Queries */
+    @media (max-width: 900px) {
+      .about-split-grid {
+        grid-template-columns: 1fr;
+      }
+      .project-card-wide {
+        grid-template-columns: 1fr;
+      }
+      .project-preview-frame {
+        height: 220px;
+      }
+      .kpi-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hud-navbar {
+        padding: 0 14px;
+      }
+      .hide-mobile {
+        display: none !important;
+      }
+    }
   </style>
 </head>
-
 <body>
-  <!-- Retro Bootloader Screen -->
+
+  <!-- Loading Bootloader Screen -->
   <div id="loading">
     <div class="boot-box">
-      <h2>Booting...</h2>
+      <h2>MIRZA-OS // COMMODORE PET 8296</h2>
       <div id="loading-bar">
         <div id="loading-bar-progress"></div>
       </div>
-      <div id="loading-items">Starting...</div>
-    </div>
-  </div>
-
-  <div id="home"></div>
-
-  <!-- 3D Retro Commodore PET 8296 Workstation Canvas -->
-  <canvas class="webgl"></canvas>
-
-  <!-- Non-WebGL Fallback View -->
-  <div id="hero-backup">
-    <div class="hero-offline-card">
-      <div class="avatar-frame-large" style="margin: 0 auto 16px;">
-        <img src="./images/mirza-title.png" alt="Muhammad Mirza Aqmal Raziq" />
-      </div>
-      <div class="brand-status" style="justify-content: center; margin-bottom: 8px;">
-        <span class="status-dot"></span> OPEN FOR 5-MONTH OJT (FEB–JUN 2027)
-      </div>
-      <h1 style="font-family: var(--font-pixel); font-size: 1.3rem; color: #fff; margin-bottom: 8px;">Muhammad Mirza Aqmal Raziq</h1>
-      <div style="font-family: var(--font-mono); font-size: 14px; color: var(--orange-bright); margin-bottom: 14px;">
-        Diploma Teknologi Komputeran • Kolej Vokasional Perdagangan JB (KVPJB)
-      </div>
-      <p style="color: var(--slate-300); font-size: 15.5px; max-width: 580px; margin: 0 auto 20px; line-height: 1.6;">
-        Final-year student specializing in IoT microcontrollers (ESP32-CAM), FAISS vector search, custom YOLOv8 computer vision, and Cisco networking.
-      </p>
-      <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-        <a class="btn" href="#about">Explore About Me ↓</a>
-        <a class="btn secondary" href="./sijil_skm3_jpk_official.pdf" target="_blank">📄 Official SKM 3 PDF</a>
+      <div id="loading-items">
+        <p>INITIALIZING RETRO 3D WORKSTATION...</p>
       </div>
     </div>
   </div>
@@ -1153,7 +1431,11 @@ const html = `<!DOCTYPE html>
       <a class="nav-sec-link" href="#about">About</a>
       <a class="nav-sec-link" href="#projects">Projects</a>
       <a class="nav-sec-link" href="#skills">Toolbox</a>
+      <a class="nav-sec-link" href="#credentials">Credentials</a>
       <a class="nav-sec-link" href="#awards">Honors</a>
+      <a class="nav-sec-link" href="#roadmap">Roadmap</a>
+      <a class="nav-sec-link" href="#leadership">Leadership</a>
+      <a class="nav-sec-link" href="#referees">Referees</a>
       <a class="nav-sec-link" href="#terminal">Terminal</a>
       <a class="nav-sec-link" href="#contact">Contact</a>
     </div>
@@ -1169,13 +1451,32 @@ const html = `<!DOCTYPE html>
       <a class="btn nav-small secondary hide-mobile" href="https://github.com/mircrtierr" target="_blank">
         GitHub
       </a>
-      <a class="btn nav-small" href="./sijil_skm3_jpk_official.pdf" target="_blank" title="Download Verified SKM 3 Digital PDF">
+      <a class="btn nav-small" href="./assets/certificates/sijil_skm3_jpk_official.pdf" target="_blank" title="Download Verified SKM 3 Digital PDF">
         📄 SKM 3 PDF
       </a>
     </div>
   </nav>
 
-  <!-- Editorial Main Content Container (Full-Width Widescreen Layout) -->
+  <!-- 3D WebGL Canvas for Commodore PET Workstation -->
+  <canvas class="webgl"></canvas>
+
+  <!-- Hero Fallback Watchdog (if WebGL fails) -->
+  <div id="hero-backup">
+    <div class="hero-card">
+      <h1 style="color: var(--orange-bright); font-family: var(--font-pixel); font-size: 20px; margin-bottom: 12px;">
+        MUHAMMAD MIRZA AQMAL RAZIQ
+      </h1>
+      <p style="color: var(--slate-300); font-size: 16px; margin-bottom: 20px;">
+        Final-Year Diploma Teknologi Komputeran • Kolej Vokasional Perdagangan JB • CGPA 3.98 • SKM Level 3 Certified
+      </p>
+      <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+        <a class="btn" href="#about">Explore About Me ↓</a>
+        <a class="btn secondary" href="./assets/certificates/sijil_skm3_jpk_official.pdf" target="_blank">📄 Official SKM 3 PDF</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Main Content Container -->
   <main>
     <div class="main-container">
     <!-- ============================================== -->
@@ -1190,80 +1491,93 @@ const html = `<!DOCTYPE html>
         </p>
       </div>
 
-      <div class="about-grid-wide">
-        <!-- Sidebar Profile Card -->
-        <div class="about-sidebar-card">
-          <div class="avatar-frame-large">
+      <div class="about-split-grid">
+        <!-- Candidate Profile Card -->
+        <div class="profile-card-sticky">
+          <div class="profile-frame">
             <img src="./images/mirza-title.png" alt="Muhammad Mirza Aqmal Raziq" />
           </div>
-          <div>
-            <h3 style="font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 4px;">Muhammad Mirza Aqmal Raziq</h3>
-            <div style="font-family: var(--font-mono); font-size: 13.5px; color: var(--orange-bright);">Diploma Teknologi Komputeran</div>
-            <div style="font-size: 13px; color: var(--slate-400); margin-top: 2px;">KVPJB • Pasir Gudang, Johor</div>
-          </div>
+          <div class="profile-name">Muhammad Mirza Aqmal Raziq</div>
+          <div class="profile-role">Diploma Teknologi Komputeran</div>
+          <div class="profile-school">KVPJB • Pasir Gudang, Johor</div>
 
-          <div class="ojt-pill-box">
-            🟢 <strong>Seeking 5-Month OJT Internship</strong><br />
-            February – June 2027
+          <div class="profile-status-badge">
+            <span class="status-dot"></span> Seeking 5-Month OJT Internship<br/>February – June 2027
           </div>
 
           <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
-            <a class="btn" href="./sijil_skm3_jpk_official.pdf" target="_blank" style="width: 100%;">
+            <a class="btn" href="./assets/certificates/sijil_skm3_jpk_official.pdf" target="_blank">
               📄 Verified SKM 3 PDF
             </a>
-            <a class="btn secondary" href="./Resume_Muhammad_Mirza_Aqmal_Raziq.pdf" target="_blank" style="width: 100%;">
-              📥 Download Resume PDF
-            </a>
-            <a class="btn secondary" href="#contact" style="width: 100%;">
-              ✉ Get in Touch
+            <a class="btn secondary" href="./Resume_Muhammad_Mirza_Aqmal_Raziq.html" target="_blank">
+              📋 View Full Web Resume
             </a>
           </div>
         </div>
 
-        <!-- Main Narrative & Stats Card -->
-        <div class="about-main-card">
-          <div>
-            <h3 style="font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 14px;">A bit about me</h3>
-            <p class="about-bio-text">
-              Hey, I'm Mirza. I am a final-year Computer Technology student at <strong>Kolej Vokasional Perdagangan Johor Bahru (KVPJB)</strong> in Pasir Gudang, Johor. Ever since I stepped into the vocational track, I've loved getting my hands dirty with real tech — whether that means crimping Cat6 RJ-45 cables in the lab until my fingers hurt, setting up Cisco routing tables, troubleshooting PC hardware, or hooking up cheap microcontrollers to Python scripts to build working computer vision systems.
-            </p>
-            <p class="about-bio-text">
-              I believe in building practical tools that solve everyday problems: I maintain a cumulative CGPA of <strong>3.98 / 4.00</strong> and earned my official <strong>Sijil Kemahiran Malaysia (SKM) Tahap 3 accreditation (Cert ID: S103882102)</strong> in IT System Support from JPK. I'm actively seeking a <strong>5-Month On-The-Job Training (OJT) internship</strong> from February to June 2027 where I can contribute to a real engineering team and learn from experienced mentors.
-            </p>
-          </div>
+        <!-- Humanized Story Narrative -->
+        <div class="about-narrative-card">
+          <h3>A bit about me</h3>
+          <p>
+            Hey, I'm Mirza. I am a final-year Computer Technology student at <strong>Kolej Vokasional Perdagangan Johor Bahru (KVPJB)</strong> in Pasir Gudang, Johor. Ever since I stepped into the vocational track, I've loved getting my hands dirty with real tech — whether that means crimping Cat6 RJ-45 cables in the lab until my fingers hurt, setting up Cisco routing tables, troubleshooting PC hardware, or hooking up cheap microcontrollers to Python scripts to build working computer vision systems.
+          </p>
+          <p>
+            I believe in building practical tools that solve everyday problems: I maintain a cumulative CGPA of <strong>3.98 / 4.00</strong> and earned my official <strong>Sijil Kemahiran Malaysia (SKM) Tahap 3 accreditation (Cert ID: S103882102)</strong> in Application Development from JPK. I'm actively seeking a <strong>5-Month On-The-Job Training (OJT) internship</strong> from February to June 2027 where I can contribute to a real engineering team and learn from experienced mentors.
+          </p>
 
-          <!-- 4 Grand KPI Stats -->
-          <div class="kpi-retro-grid">
-            <div class="kpi-retro-box">
-              <div class="kpi-retro-num">3.98</div>
-              <div class="kpi-retro-label">CGPA</div>
-              <div class="kpi-retro-sub">Academic Excellence</div>
+          <!-- 4 KPI Metrics -->
+          <div class="kpi-row">
+            <div class="kpi-tile">
+              <div class="kpi-value">3.98</div>
+              <div class="kpi-label">CGPA</div>
+              <div class="kpi-sub">Academic Cohort Distinction</div>
             </div>
-
-            <div class="kpi-retro-box">
-              <div class="kpi-retro-num">SKM 3</div>
-              <div class="kpi-retro-label">JPK Certified</div>
-              <div class="kpi-retro-sub">ID: S103882102</div>
+            <div class="kpi-tile">
+              <div class="kpi-value">SKM 3</div>
+              <div class="kpi-label">JPK Certified</div>
+              <div class="kpi-sub">ID: S103882102</div>
             </div>
-
-            <div class="kpi-retro-box">
-              <div class="kpi-retro-num">5 MOS</div>
-              <div class="kpi-retro-label">OJT Window</div>
-              <div class="kpi-retro-sub">Feb – June 2027</div>
+            <div class="kpi-tile">
+              <div class="kpi-value">5 MOS</div>
+              <div class="kpi-label">OJT Window</div>
+              <div class="kpi-sub">Feb – June 2027</div>
             </div>
-
-            <div class="kpi-retro-box">
-              <div class="kpi-retro-num">TOP 5</div>
-              <div class="kpi-retro-label">Podiums</div>
-              <div class="kpi-retro-sub">3x Competitions</div>
+            <div class="kpi-tile">
+              <div class="kpi-value">TOP 5</div>
+              <div class="kpi-label">Podiums</div>
+              <div class="kpi-sub">State &amp; National Competitions</div>
             </div>
           </div>
 
-          <!-- Live Status Readout -->
-          <div class="live-status-card">
-            <span>⚡</span>
-            <div>
-              <strong style="color: #fff;">Currently:</strong> Finalizing SmartAttend biometric edge deployment &amp; preparing for final-semester practical assessments.
+          <!-- Quick Candidate Matrix -->
+          <div class="quick-matrix-grid">
+            <div class="matrix-item">
+              <div class="matrix-icon">🎓</div>
+              <div class="matrix-content">
+                <span class="matrix-label">Educational Base</span>
+                <span class="matrix-value">KV Perdagangan Johor Bahru</span>
+              </div>
+            </div>
+            <div class="matrix-item">
+              <div class="matrix-icon">📍</div>
+              <div class="matrix-content">
+                <span class="matrix-label">Location &amp; Mobility</span>
+                <span class="matrix-value">Pasir Gudang / JB / Greater KL / Remote</span>
+              </div>
+            </div>
+            <div class="matrix-item">
+              <div class="matrix-icon">💡</div>
+              <div class="matrix-content">
+                <span class="matrix-label">Core Focus</span>
+                <span class="matrix-value">Edge AI, ESP32 Microcontrollers, Web Systems</span>
+              </div>
+            </div>
+            <div class="matrix-item">
+              <div class="matrix-icon">🗣️</div>
+              <div class="matrix-content">
+                <span class="matrix-label">Languages</span>
+                <span class="matrix-value">Bahasa Melayu (Native), English (Proficient)</span>
+              </div>
             </div>
           </div>
         </div>
@@ -1271,14 +1585,14 @@ const html = `<!DOCTYPE html>
     </section>
 
     <!-- ============================================== -->
-    <!-- SECTION 2: FEATURED PROJECTS (WIDE 2-COLUMN)   -->
+    <!-- SECTION 2: SELECTED WORK (ENGINEERED PROJECTS) -->
     <!-- ============================================== -->
     <section id="projects">
       <div class="section-header-block">
         <span class="section-tag"><span class="status-dot"></span> 02 // SELECTED WORK</span>
         <h2 class="section-title">Projects I built to solve real problems at college.</h2>
         <p class="section-desc">
-          Practical systems built with accessible hardware, Python, neural embeddings, and real-time inference.
+          Practical systems built with accessible hardware, Python, neural embeddings, relational databases, and real-time inference.
         </p>
       </div>
 
@@ -1295,378 +1609,940 @@ const html = `<!DOCTYPE html>
             <strong>The Problem:</strong> Every morning at our college, lecturers spent 10 to 15 minutes passing around paper attendance sheets. Sheets were misplaced, class time was wasted, and students sometimes signed for their absent friends. Commercial biometric scanners cost thousands of ringgit that student departments don't have.
           </p>
           <p class="project-story-p">
-            <strong>How I Built It:</strong> I proved we could build a fast, reliable attendance system using an accessible <strong>RM35 ESP32-CAM module</strong> mounted at the classroom doorway. It streams video over campus Wi-Fi to a local Python server. The server extracts 512D ArcFace facial embeddings and matches them against our student vector database using FAISS in <strong>less than 250 milliseconds</strong>! Once verified, it logs the attendance timestamp into SQLite and plays a friendly confirmation chime.
+            <strong>How I Built It:</strong> I proved we could build a fast, reliable attendance system using an accessible <strong>RM35 ESP32-CAM module</strong> mounted at the classroom doorway. It streams video over campus Wi-Fi to a local Python server. The server extracts 512D ArcFace facial embeddings and matches them against our student vector database using FAISS in <strong>less than 250 milliseconds</strong>! Once verified, it logs the attendance timestamp into SQLite and sends a Telegram notification.
           </p>
 
           <div class="project-takeaway-box">
             💡 <strong>Key takeaway:</strong> Running heavy neural nets on microcontrollers causes extreme heat and dropped frames. Offloading the 512D ArcFace search to a local Python host kept the ESP32 cool and our response time under a quarter-second.
           </div>
 
-          <ul class="retro-tags-list">
-            <li>ESP32-CAM</li>
-            <li>Python 3</li>
-            <li>FAISS 512D Vector Index</li>
-            <li>InsightFace</li>
-            <li>SQLite</li>
-            <li>Sub-250ms Matching</li>
-          </ul>
-
-          <button class="collapse-toggle-btn" onclick="toggleAccordion(this)">
-            [+] View Technical Build Details
-          </button>
-          <div class="collapse-content">
-            <ul class="collapse-list">
-              <li><strong>• Edge Camera Node:</strong> ESP32-CAM with OV2640 sensor streaming JPEG frames over local LAN via socket connection.</li>
-              <li><strong>• Vector Search Architecture:</strong> Built on FAISS <code>IndexFlatL2</code> querying 500+ student embeddings with an empirical Euclidean distance threshold of 0.42 to prevent false positives.</li>
-              <li><strong>• Duplicate Scan Suppression:</strong> 60-second window lock in SQLite so walking past the lens twice doesn't record double attendance.</li>
-            </ul>
+          <div class="tech-pill-list">
+            <span class="tech-pill">ESP32-CAM</span>
+            <span class="tech-pill">Python 3</span>
+            <span class="tech-pill">FAISS 512D Vector Index</span>
+            <span class="tech-pill">InsightFace</span>
+            <span class="tech-pill">SQLite / MySQL</span>
+            <span class="tech-pill">Flask REST API</span>
+            <span class="tech-pill">Telegram Bot</span>
           </div>
+
+          <!-- Architecture ASCII Box -->
+          <div class="arch-box">
+            <div class="arch-box-title">⚡ SYSTEM ARCHITECTURE &amp; DATA FLOW</div>
+[ESP32-CAM Hardware (OV2640)]
+         │  (Wi-Fi 802.11n RTSP/HTTP Stream)
+         ▼
+[Flask Edge Gateway] ──► [InsightFace ArcFace 512D]
+                                │
+                                ▼
+                     [FAISS Vector Index (L2)]
+                                │ (&lt;250ms vector match)
+                                ▼
+                     [MySQL / SQLite Attendance Log]
+                                │
+                                ▼
+                     [WebSocket Dashboard &amp; Telegram Alert]</div>
+
+          <details class="tech-drawer">
+            <summary><span>Technical Specifications &amp; Design Notes</span> <span>[+]</span></summary>
+            <div class="drawer-content">
+              <p>Hardware wiring uses 3.3V LDO regulator on the ESP32 to eliminate brownouts during Wi-Fi transmission. FAISS vector index utilizes IndexFlatL2 for exact cosine/Euclidean distance comparison across all enrolled student face encodings.</p>
+              <ul>
+                <li>Frame Resolution: SVGA (800x600) @ 15fps over local LAN.</li>
+                <li>Enrollment: 5-angle face capture with automatic bounding-box cropping.</li>
+                <li>Fallback: Manual supervisor override pin if lighting conditions degrade.</li>
+              </ul>
+            </div>
+          </details>
         </div>
 
-        <!-- Wide Project Visual Frame -->
-        <div class="project-card-image">
-          <img src="./images/smartattend_dashboard.jpg" alt="SmartAttend Biometric System Interface" loading="lazy" />
+        <div class="project-preview-frame">
+          <img src="./images/smartattend_dashboard.jpg" alt="SmartAttend KVPJB Dashboard" loading="lazy" />
         </div>
       </div>
 
-      <!-- Project 2: YOLO Custom Object Classifier -->
+      <!-- Project 2: YOLOv8 Object Classification -->
       <div class="project-card-wide">
         <div>
           <div class="project-header-row">
-            <span class="project-category-chip">Machine Learning • Google Colab GPU</span>
+            <span class="project-category-chip">Machine Learning &amp; Computer Vision</span>
             <span class="project-year-badge">2024</span>
           </div>
-          <h3 class="project-main-title">Lab Tool Vision Tracker — YOLOv8 Custom Classifier</h3>
+          <h3 class="project-main-title">Custom YOLOv8 Vision &amp; Hardware Classifier</h3>
           
           <p class="project-story-p">
-            <strong>The Problem:</strong> In our vocational computer hardware lab, small tools like digital multimeters, LAN cable testers, and RJ-45 crimping pliers frequently went missing after practical exams. Lecturers had to inspect every workstation rack before dismissing class.
+            <strong>The Problem:</strong> When students return computer parts and test equipment to our electronics lab, missing adapters and multimeter probes often went unnoticed until the next practical class, causing friction and missing equipment records.
           </p>
           <p class="project-story-p">
-            <strong>How I Built It:</strong> I gathered and hand-annotated <strong>1,200 photos of lab tools</strong> under various angles and glare conditions. I trained a custom YOLOv8 model using Google Colab's free GPU tier (babysitting the notebook late at night so the runtime wouldn't disconnect!). The finished model runs on a standard laptop webcam, detecting equipment with <strong>92.4% accuracy at 18ms per frame</strong> and immediately flagging any missing tool slot.
+            <strong>How I Built It:</strong> I collected and annotated over 1,200 photos of lab tools and components using Roboflow. I trained an Ultralytics YOLOv8 model using a Tesla T4 GPU in Google Colab, balancing bounding box accuracy against inference speed. The resulting model achieved <strong>92.4% mAP@0.5</strong>, running real-time multi-object detection at 38 FPS through a live USB webcam feed on OpenCV.
           </p>
 
           <div class="project-takeaway-box">
-            💡 <strong>Key takeaway:</strong> Metal tables in the lab created severe glare. Adding brightness and perspective augmentations during training boosted recall from 78% to 92.4% on reflective tools.
+            💡 <strong>Key takeaway:</strong> Data quality and augmentation (HSV shifts, rotational jitter, mosaic augmentation) mattered significantly more than hyperparameter tuning. Clean training labels turned a struggling 70% model into a 92% accurate classifier.
           </div>
 
-          <ul class="retro-tags-list">
-            <li>YOLOv8</li>
-            <li>Google Colab GPU</li>
-            <li>PyTorch</li>
-            <li>OpenCV</li>
-            <li>Python</li>
-            <li>Real-Time Video Inference</li>
-          </ul>
-
-          <button class="collapse-toggle-btn" onclick="toggleAccordion(this)">
-            [+] View Training &amp; Dataset Specs
-          </button>
-          <div class="collapse-content">
-            <ul class="collapse-list">
-              <li><strong>• Dataset Preparation:</strong> 1,200 annotated photos with mosaic augmentation, random brightness shifts, and rotational flips.</li>
-              <li><strong>• Training Details:</strong> Ultralytics YOLOv8 trained across 100 epochs on a Tesla T4 GPU, exported for low-latency CPU webcam inference.</li>
-            </ul>
+          <div class="tech-pill-list">
+            <span class="tech-pill">YOLOv8</span>
+            <span class="tech-pill">PyTorch</span>
+            <span class="tech-pill">Google Colab GPU</span>
+            <span class="tech-pill">Roboflow</span>
+            <span class="tech-pill">OpenCV</span>
+            <span class="tech-pill">Python 3</span>
           </div>
+
+          <!-- Architecture ASCII Box -->
+          <div class="arch-box">
+            <div class="arch-box-title">⚡ TRAINING &amp; INFERENCE PIPELINE</div>
+[1,200 Annotated Photos (Roboflow)]
+         │  (Mosaic &amp; HSV Augmentation)
+         ▼
+[Google Colab Tesla T4 GPU] ──► [Ultralytics YOLOv8 Nano/Small]
+                                        │
+                                        ▼
+                              [92.4% mAP@0.5 Benchmark]
+                                        │
+                                        ▼
+                              [OpenCV Real-Time Inference @ 38 FPS]</div>
+
+          <details class="tech-drawer">
+            <summary><span>Technical Specifications &amp; Design Notes</span> <span>[+]</span></summary>
+            <div class="drawer-content">
+              <p>Trained using 100 epochs with early stopping on validation loss plateau. Benchmarked across YOLOv8n (nano) and YOLOv8s (small) models to assess CPU vs GPU inference latency.</p>
+              <ul>
+                <li>Precision: 0.918 | Recall: 0.895 | mAP50: 0.924</li>
+                <li>Inference: ONNX Runtime export for lightweight CPU deployment.</li>
+              </ul>
+            </div>
+          </details>
         </div>
 
-        <!-- Wide Project Visual Frame -->
-        <div class="project-card-image">
-          <img src="./images/yolo_colab_detection.jpg" alt="YOLO Custom Detection on Google Colab" loading="lazy" />
+        <div class="project-preview-frame">
+          <img src="./images/yolo_colab_detection.jpg" alt="YOLO Object Detection in Google Colab" loading="lazy" />
         </div>
       </div>
 
-      <!-- Project 3: Beyond The Mic Podcast -->
+      <!-- Project 3: Beyond The Mic Broadcast Production -->
       <div class="project-card-wide">
         <div>
           <div class="project-header-row">
-            <span class="project-category-chip">Audio Engineering &amp; Leadership • National Finalist</span>
+            <span class="project-category-chip">Audio Engineering &amp; Live Broadcast</span>
             <span class="project-year-badge">2026</span>
           </div>
-          <h3 class="project-main-title">Beyond The Mic Podcast — Audio Engineering &amp; Mastering</h3>
+          <h3 class="project-main-title">Beyond The Mic — National Podcast Audio Engineering</h3>
           
           <p class="project-story-p">
-            <strong>The Experience:</strong> Representing the state of Johor and KVPJB at the National Finals of Petah KPM 2026 at the Putrajaya International Convention Centre (PICC) was an unforgettable journey. We competed against top student production teams from across Malaysia.
+            <strong>The Challenge:</strong> Representing Kolej Vokasional and the state of Johor at the national-level <em>PETAH MADANI: Beyond The Mic Challenge</em> at the Putrajaya International Convention Centre (PICC). The competition required clean multi-track recording, dynamic noise gating, and studio-grade mastering under strict production deadlines.
           </p>
           <p class="project-story-p">
-            <strong>My Technical Role:</strong> In addition to co-hosting the podcast, I was in charge of our live audio engineering and broadcast mastering. A podcast can have compelling discussion, but if the audio clips or has hollow hall echo, listeners tune out. I managed dual dynamic XLR microphones, dialed in real-time gain staging, configured downward expansion to kill convention hall rumble, and mastered the broadcast track to the international <strong>EBU R128 (-14 LUFS) broadcast standard</strong>. Our team brought home <strong>5th Place Nationally (Kelima Kebangsaan)</strong>!
+            <strong>How I Engineered It:</strong> I managed the full audio chain — configuring microphone positioning to prevent proximity muddiness, establishing real-time digital gain staging in Audacity and OBS Studio, and mastering the final output to comply with <strong>EBU R128 loudness standards (-16 LUFS)</strong>. Our team was awarded <strong>Fifth Place National</strong> among top colleges across Malaysia.
           </p>
 
           <div class="project-takeaway-box">
-            💡 <strong>Key takeaway:</strong> Big convention halls have harsh reflections. Setting upward compression with a fast downward expander gave us studio-clean voice isolation even in a bustling venue.
+            💡 <strong>Key takeaway:</strong> Great tech means nothing without clean communication. Managing high-stakes audio under live stage pressure taught me calmness, audio physics, and rapid troubleshooting under a clock.
           </div>
 
-          <ul class="retro-tags-list">
-            <li>Live Broadcast Audio</li>
-            <li>Acoustic Noise Suppression</li>
-            <li>EBU R128 Loudness Standard</li>
-            <li>PICC Putrajaya</li>
-            <li>Petah KPM 2026</li>
-          </ul>
-
-          <button class="collapse-toggle-btn" onclick="toggleAccordion(this)">
-            [+] View Audio Production Details
-          </button>
-          <div class="collapse-content">
-            <ul class="collapse-list">
-              <li><strong>• Audio Chain:</strong> Dual balanced XLR dynamic microphones with low-noise preamps, shock mounts, and dedicated pop filtration.</li>
-              <li><strong>• Real-Time Processing:</strong> Phase-aligned dynamic EQ, multiband downward expansion, and transparent brickwall limiting with a -1.0 dBTP ceiling.</li>
-            </ul>
+          <div class="tech-pill-list">
+            <span class="tech-pill">Audacity</span>
+            <span class="tech-pill">OBS Studio</span>
+            <span class="tech-pill">EBU R128 Loudness Standards</span>
+            <span class="tech-pill">Multi-Track Mastering</span>
+            <span class="tech-pill">PICC Putrajaya</span>
           </div>
+
+          <details class="tech-drawer">
+            <summary><span>Technical Specifications &amp; Design Notes</span> <span>[+]</span></summary>
+            <div class="drawer-content">
+              <p>Managed multi-channel microphone routing with compression threshold set at -18dB (3:1 ratio). Applied surgical high-pass filtering at 80Hz to eliminate convention hall HVAC rumble.</p>
+            </div>
+          </details>
         </div>
 
-        <!-- Wide Project Visual Frame -->
-        <div class="project-card-image">
-          <img src="./images/trophy_petah_madani_podcast.jpg" alt="Petah KPM 2026 National Trophy" loading="lazy" />
+        <div class="project-preview-frame">
+          <img src="./images/trophy_petah_madani_podcast.jpg" alt="Beyond The Mic Trophy at PICC Putrajaya" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Project 4: KV Skills Web Technology System -->
+      <div class="project-card-wide">
+        <div>
+          <div class="project-header-row">
+            <span class="project-category-chip">Full-Stack Web Development • KV Skills</span>
+            <span class="project-year-badge">2024 – 2025</span>
+          </div>
+          <h3 class="project-main-title">KV Skills Web Technology Competition Portal</h3>
+          
+          <p class="project-story-p">
+            <strong>The Problem:</strong> In Malaysia's competitive KV Skills Web Technology event, participants must build a complete dynamic web platform from scratch in under 3 hours without using any external npm frameworks or internet package managers.
+          </p>
+          <p class="project-story-p">
+            <strong>How I Built It:</strong> Constructed a responsive, multi-role web application using vanilla PHP 8, MariaDB/MySQL, and CSS3. Engineered secure session-based authentication with prepared PDO statements to completely mitigate SQL injection vectors, implemented timetable scheduling algorithms, and dynamic admin reporting dashboards.
+          </p>
+
+          <div class="project-takeaway-box">
+            💡 <strong>Key takeaway:</strong> Writing vanilla PHP under timed competition rules builds ironclad fundamentals. You truly understand HTTP header handling, session cookies, and relational database schema design without framework magic.
+          </div>
+
+          <div class="tech-pill-list">
+            <span class="tech-pill">PHP 8</span>
+            <span class="tech-pill">MySQL / MariaDB</span>
+            <span class="tech-pill">Vanilla JavaScript</span>
+            <span class="tech-pill">PDO Security</span>
+            <span class="tech-pill">Session Auth</span>
+            <span class="tech-pill">KV Skills 2nd Place</span>
+          </div>
+
+          <details class="tech-drawer">
+            <summary><span>Technical Specifications &amp; Design Notes</span> <span>[+]</span></summary>
+            <div class="drawer-content">
+              <p>Achieved 1st Runner-Up (2nd Place) College Level (August 2024) and Consolation Prize at Johor Zone Level (July 2025). Built modular MVC-like routing with parameterized queries.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="project-preview-frame">
+          <img src="./images/trophy_johan_apps_ideation_johor.jpg" alt="Web Technology Competition Trophy" loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Project 5: Java Desktop Database Management System -->
+      <div class="project-card-wide">
+        <div>
+          <div class="project-header-row">
+            <span class="project-category-chip">Desktop Software Engineering • Java &amp; JDBC</span>
+            <span class="project-year-badge">2024</span>
+          </div>
+          <h3 class="project-main-title">Academic Equipment &amp; Inventory Management System</h3>
+          
+          <p class="project-story-p">
+            <strong>The Problem:</strong> Tracking department equipment loans and testing multimeters on loose paper logbooks led to untracked inventory discrepancies and damaged lab equipment.
+          </p>
+          <p class="project-story-p">
+            <strong>How I Built It:</strong> Programmed a robust desktop application in NetBeans using Java Swing (JFrame), JDBC driver, and MariaDB. Implemented custom table cell renderers, dynamic real-time text searching, atomic multi-table transaction commits, and automatic PDF receipt printing for borrowed equipment.
+          </p>
+
+          <div class="project-takeaway-box">
+            💡 <strong>Key takeaway:</strong> Building native desktop GUIs taught me desktop lifecycle states, thread concurrency (preventing UI freezes during database lookups), and defensive database transaction rollbacks.
+          </div>
+
+          <div class="tech-pill-list">
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">Java Swing (JFrame)</span>
+            <span class="tech-pill">NetBeans</span>
+            <span class="tech-pill">JDBC</span>
+            <span class="tech-pill">MariaDB</span>
+            <span class="tech-pill">Transaction Rollback</span>
+          </div>
+
+          <details class="tech-drawer">
+            <summary><span>Technical Specifications &amp; Design Notes</span> <span>[+]</span></summary>
+            <div class="drawer-content">
+              <p>Engineered clean data-access-object (DAO) architecture separating UI views from database connections, with input sanitization regex and try-with-resources statement management.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="project-preview-frame">
+          <img src="./images/trophy_android_national_mmu.jpg" alt="Desktop Software Engineering System" loading="lazy" />
         </div>
       </div>
     </section>
 
     <!-- ============================================== -->
-    <!-- SECTION 3: SKILLS (EXPANSIVE 4-COLUMN MATRIX)  -->
+    <!-- SECTION 3: TOOLBOX & TECHNICAL STACK           -->
     <!-- ============================================== -->
     <section id="skills">
       <div class="section-header-block">
         <span class="section-tag"><span class="status-dot"></span> 03 // TOOLBOX</span>
-        <h2 class="section-title">Technologies and tools I actually work with.</h2>
+        <h2 class="section-title">Technical disciplines, languages, and tools I use.</h2>
         <p class="section-desc">
-          Hands-on hardware, computer vision models, Cisco networking, and software tools I use to build projects.
+          Practical skills gained through hands-on vocational coursework, lab experiments, independent projects, and certified standards.
         </p>
       </div>
 
-      <div class="skills-grid-wide">
-        <div class="skill-card-column">
-          <div class="skills-col-title">⚡ IoT &amp; Embedded Hardware</div>
-          <div class="skills-pills-wrap">
-            <div class="skill-chip"><span>ESP32 &amp; ESP32-CAM</span> <span class="skill-chip-tag">Edge AI</span></div>
-            <div class="skill-chip"><span>Arduino C / C++</span> <span class="skill-chip-tag">Firmware</span></div>
-            <div class="skill-chip"><span>Sensors (PIR, Ultrasonic, DHT)</span> <span class="skill-chip-tag">Telemetry</span></div>
-            <div class="skill-chip"><span>Buses (UART, I2C, SPI)</span> <span class="skill-chip-tag">Hardware</span></div>
-            <div class="skill-chip"><span>Relays &amp; Actuators</span> <span class="skill-chip-tag">Control</span></div>
-            <div class="skill-chip"><span>UDP Socket Streaming</span> <span class="skill-chip-tag">Network</span></div>
+      <div class="skills-quad-grid">
+        <!-- AI & Vision -->
+        <div class="skill-quad-card">
+          <div class="skill-quad-header">
+            <div class="skill-icon-bubble">👁️</div>
+            <div class="skill-quad-title">AI &amp; Computer Vision</div>
+          </div>
+          <div class="skill-quad-desc">
+            Deep neural embeddings, real-time object detection, and vector similarity search.
+          </div>
+          <div class="skill-chip-stack">
+            <div class="skill-chip-item">
+              <span>InsightFace &amp; ArcFace</span>
+              <span class="skill-chip-tag">512D Embeddings</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>FAISS Vector Search</span>
+              <span class="skill-chip-tag">&lt;250ms Index</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Ultralytics YOLOv8</span>
+              <span class="skill-chip-tag">Colab T4 GPU</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>OpenCV &amp; Roboflow</span>
+              <span class="skill-chip-tag">Video Pipelines</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>PyTorch Basics</span>
+              <span class="skill-chip-tag">Tensors &amp; Loss</span>
+            </div>
           </div>
         </div>
 
-        <div class="skill-card-column">
-          <div class="skills-col-title">🎯 AI &amp; Computer Vision</div>
-          <div class="skills-pills-wrap">
-            <div class="skill-chip"><span>Python 3 (Primary Language)</span> <span class="skill-chip-tag">Core</span></div>
-            <div class="skill-chip"><span>FAISS 512D Vector Index</span> <span class="skill-chip-tag">Similarity</span></div>
-            <div class="skill-chip"><span>YOLOv8 Custom Object Detection</span> <span class="skill-chip-tag">Vision</span></div>
-            <div class="skill-chip"><span>InsightFace (ArcFace ResNet-50)</span> <span class="skill-chip-tag">Biometric</span></div>
-            <div class="skill-chip"><span>OpenCV Video Pipeline</span> <span class="skill-chip-tag">CV</span></div>
-            <div class="skill-chip"><span>Google Colab Cloud GPU</span> <span class="skill-chip-tag">Training</span></div>
+        <!-- Embedded & IoT -->
+        <div class="skill-quad-card">
+          <div class="skill-quad-header">
+            <div class="skill-icon-bubble">⚡</div>
+            <div class="skill-quad-title">IoT &amp; Embedded Tech</div>
+          </div>
+          <div class="skill-quad-desc">
+            Microcontroller firmware, hardware interfacing, and camera modules.
+          </div>
+          <div class="skill-chip-stack">
+            <div class="skill-chip-item">
+              <span>ESP32 &amp; ESP32-CAM</span>
+              <span class="skill-chip-tag">Firmware &amp; Wi-Fi</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Arduino C / C++</span>
+              <span class="skill-chip-tag">Hardware Control</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>UART / I2C / SPI</span>
+              <span class="skill-chip-tag">Bus Protocols</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Sensor Interfacing</span>
+              <span class="skill-chip-tag">PIR, Relay, DHT</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Power Diagnostics</span>
+              <span class="skill-chip-tag">3.3V LDO Brownout</span>
+            </div>
           </div>
         </div>
 
-        <div class="skill-card-column">
-          <div class="skills-col-title">🛠 IT Support &amp; Cisco Networking</div>
-          <div class="skills-pills-wrap">
-            <div class="skill-chip"><span>SKM Tahap 3: IT Support</span> <span class="skill-chip-tag">Certified</span></div>
-            <div class="skill-chip"><span>Cisco CCNA: Routing &amp; Switching</span> <span class="skill-chip-tag">Cisco</span></div>
-            <div class="skill-chip"><span>Cisco IT Essentials: PC Repair</span> <span class="skill-chip-tag">Hardware</span></div>
-            <div class="skill-chip"><span>Cat5e / Cat6 RJ-45 Cabling</span> <span class="skill-chip-tag">Lab</span></div>
-            <div class="skill-chip"><span>VLAN &amp; Subnet Configuration</span> <span class="skill-chip-tag">IP Ops</span></div>
-            <div class="skill-chip"><span>Linux CLI &amp; Bash Scripting</span> <span class="skill-chip-tag">Terminal</span></div>
+        <!-- Web & Backend -->
+        <div class="skill-quad-card">
+          <div class="skill-quad-header">
+            <div class="skill-icon-bubble">💻</div>
+            <div class="skill-quad-title">Web &amp; Backend Dev</div>
+          </div>
+          <div class="skill-quad-desc">
+            Server APIs, secure relational databases, and dynamic web interfaces.
+          </div>
+          <div class="skill-chip-stack">
+            <div class="skill-chip-item">
+              <span>Python 3 &amp; Flask</span>
+              <span class="skill-chip-tag">REST Endpoints</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>PHP 8 &amp; Laravel</span>
+              <span class="skill-chip-tag">KV Skills 2nd</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Java &amp; Swing GUI</span>
+              <span class="skill-chip-tag">NetBeans / JDBC</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>MySQL &amp; SQLite</span>
+              <span class="skill-chip-tag">Relational Schemas</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>JavaScript (ES6+)</span>
+              <span class="skill-chip-tag">DOM &amp; Fetch</span>
+            </div>
           </div>
         </div>
 
-        <div class="skill-card-column">
-          <div class="skills-col-title">💻 Software &amp; Media Tools</div>
-          <div class="skills-pills-wrap">
-            <div class="skill-chip"><span>JavaScript &amp; HTML5/CSS3</span> <span class="skill-chip-tag">Web UI</span></div>
-            <div class="skill-chip"><span>SQLite &amp; MySQL Databases</span> <span class="skill-chip-tag">SQL</span></div>
-            <div class="skill-chip"><span>Git &amp; GitHub Version Control</span> <span class="skill-chip-tag">VCS</span></div>
-            <div class="skill-chip"><span>VS Code Workspace</span> <span class="skill-chip-tag">IDE</span></div>
-            <div class="skill-chip"><span>DAW Audio Mastering (EBU R128)</span> <span class="skill-chip-tag">Audio</span></div>
-            <div class="skill-chip"><span>Windows / Linux System Recovery</span> <span class="skill-chip-tag">Admin</span></div>
+        <!-- Systems & Networking -->
+        <div class="skill-quad-card">
+          <div class="skill-quad-header">
+            <div class="skill-icon-bubble">🔌</div>
+            <div class="skill-quad-title">Networking &amp; Systems</div>
+          </div>
+          <div class="skill-quad-desc">
+            Certified vocational IT support, Cat6 cabling, Cisco routing, and broadcast audio.
+          </div>
+          <div class="skill-chip-stack">
+            <div class="skill-chip-item">
+              <span>SKM Tahap 3 Support</span>
+              <span class="skill-chip-tag">Gov Certified</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Cisco Packet Tracer</span>
+              <span class="skill-chip-tag">VLAN &amp; Routing</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Cat6 RJ-45 Cabling</span>
+              <span class="skill-chip-tag">T568B Crimping</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Linux &amp; Bash</span>
+              <span class="skill-chip-tag">CLI Navigation</span>
+            </div>
+            <div class="skill-chip-item">
+              <span>Audacity &amp; OBS Studio</span>
+              <span class="skill-chip-tag">EBU R128 PICC</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================== -->
-    <!-- SECTION 4: PODIUM HONORS & AWARDS              -->
+    <!-- SECTION 4: CREDENTIALS & ACCREDITATIONS (NEW)  -->
+    <!-- ============================================== -->
+    <section id="credentials">
+      <div class="section-header-block">
+        <span class="section-tag"><span class="status-dot"></span> 04 // CREDENTIALS &amp; ACCREDITATIONS</span>
+        <h2 class="section-title">Verified certifications and government qualifications.</h2>
+        <p class="section-desc">
+          Accredited qualifications backed by official government departments, international digital standards, and industrial programs.
+        </p>
+      </div>
+
+      <div class="certs-grid">
+        <!-- SKM 3 Card -->
+        <div class="cert-card">
+          <div class="cert-card-img">
+            <img src="./assets/certificates/cert_skm3_jpk.png" alt="Sijil Kemahiran Malaysia SKM 3 Certificate" loading="lazy" />
+          </div>
+          <div class="cert-card-content">
+            <div>
+              <span class="cert-issuer">JPK KEMENTERIAN SUMBER MANUSIA</span>
+              <h4 class="cert-title">Sijil Kemahiran Malaysia (SKM) Tahap 3</h4>
+              <p class="cert-desc">
+                National vocational qualification in <strong>Application Development (NOSS: IT-010-3:2016)</strong>. Rigorously assesses software lifecycle, database modeling, and code implementation.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+              <span class="cert-id-tag">ID: S103882102</span>
+              <a class="btn nav-small" href="./assets/certificates/sijil_skm3_jpk_official.pdf" target="_blank">📄 View PDF</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ICDL AI Essentials Card -->
+        <div class="cert-card">
+          <div class="cert-card-img">
+            <img src="./assets/certificates/cert_icdl_ai_essentials.png" alt="ICDL AI Essentials Certificate" loading="lazy" />
+          </div>
+          <div class="cert-card-content">
+            <div>
+              <span class="cert-issuer">ICDL ASIA • THE DIGITAL SKILLS STANDARD</span>
+              <h4 class="cert-title">ICDL Certificate — AI Essentials (Syllabus 2.0)</h4>
+              <p class="cert-desc">
+                Issued 5 November 2026. Covers foundational principles of machine learning, generative AI, responsible AI ethics, prompt engineering, and security implications.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+              <span class="cert-id-tag">Date: Nov 2026</span>
+              <a class="btn nav-small secondary" href="./assets/certificates/all_certificates.pdf" target="_blank">📄 View In Dossier</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cisco IT Essentials Card -->
+        <div class="cert-card">
+          <div class="cert-card-img">
+            <img src="./assets/certificates/cert_cisco_it_essentials.png" alt="Cisco IT Essentials Certificate" loading="lazy" />
+          </div>
+          <div class="cert-card-content">
+            <div>
+              <span class="cert-issuer">CISCO NETWORKING ACADEMY • KVPJB</span>
+              <h4 class="cert-title">Cisco Networking Academy — IT Essentials</h4>
+              <p class="cert-desc">
+                Awarded 11 April 2026. Practical mastery of computer hardware architecture, OS installation, diagnostic troubleshooting, TCP/IP networking, and cybersecurity best practices.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+              <span class="cert-id-tag">Date: Apr 2026</span>
+              <a class="btn nav-small secondary" href="./assets/certificates/all_certificates.pdf" target="_blank">📄 View In Dossier</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- OpenAI Academy Suite Card -->
+        <div class="cert-card">
+          <div class="cert-card-img">
+            <img src="./assets/certificates/cert_openai_ai_foundations.png" alt="OpenAI Academy Certification" loading="lazy" />
+          </div>
+          <div class="cert-card-content">
+            <div>
+              <span class="cert-issuer">OPENAI ACADEMY</span>
+              <h4 class="cert-title">OpenAI Academy — AI Foundations &amp; Agents</h4>
+              <p class="cert-desc">
+                Accredited in AI Foundations, Autonomous Agents &amp; Workflows, and Applied AI paradigms, exploring multi-agent orchestration and API integration patterns.
+              </p>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+              <span class="cert-id-tag">OpenAI Suite</span>
+              <a class="btn nav-small secondary" href="./assets/certificates/all_certificates.pdf" target="_blank">📄 View In Dossier</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Consolidated PDF Banner -->
+      <div class="cert-banner-wide" style="margin-top: 28px;">
+        <div>
+          <div class="cert-badge-tag">★ CONSOLIDATED ACADEMIC PORTFOLIO</div>
+          <div class="cert-title-big">All Official Certificates in One PDF (2.3 MB)</div>
+          <div class="cert-meta-info">
+            Includes official SKM Tahap 3 certificate, ICDL AI Essentials, Cisco IT Essentials, and workshop transcripts.
+          </div>
+        </div>
+        <a class="btn" href="./assets/certificates/all_certificates.pdf" target="_blank">
+          📄 Download All Certificates PDF
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 5: COMPETITIONS & HONORS (EXPANDED)    -->
     <!-- ============================================== -->
     <section id="awards">
       <div class="section-header-block">
-        <span class="section-tag"><span class="status-dot"></span> 04 // COMPETITIONS &amp; CERTIFICATIONS</span>
-        <h2 class="section-title">Podium finishes and verified credentials.</h2>
+        <span class="section-tag"><span class="status-dot"></span> 05 // COMPETITIONS &amp; HONORS</span>
+        <h2 class="section-title">Podium finishes representing KVPJB and the state of Johor.</h2>
         <p class="section-desc">
-          Honors earned representing KVPJB and the state of Johor at state and national competitive levels.
+          Honors earned representing my college and state at state and national competitive levels in software, mobile apps, and broadcast production.
         </p>
       </div>
 
       <div class="awards-grid-wide">
+        <!-- Trophy 1 -->
         <div class="trophy-tile">
           <div>
-            <span class="trophy-badge-pill">🥇 JOHAN (CHAMPION)</span>
+            <span class="trophy-badge-pill">🥇 JOHAN (CHAMPION) • STATE LEVEL</span>
             <div class="trophy-photo-frame">
               <img src="./images/trophy_johan_apps_ideation_johor.jpg" alt="Johan Apps Ideation Challenge Johor Trophy" loading="lazy" />
             </div>
           </div>
           <div>
             <div class="trophy-title-text">Johan Apps Ideation Challenge</div>
-            <div class="trophy-desc-text">State Level Android Innovation • Johor (2023)</div>
+            <div class="trophy-desc-text">Jabatan Pendidikan Negeri Johor (2023) • Secondary School Android Innovation</div>
           </div>
         </div>
 
+        <!-- Trophy 2 -->
         <div class="trophy-tile">
           <div>
-            <span class="trophy-badge-pill">🥉 TEMPAT KETIGA</span>
+            <span class="trophy-badge-pill">🥉 TEMPAT KETIGA • NATIONAL LEVEL</span>
             <div class="trophy-photo-frame">
               <img src="./images/trophy_android_national_mmu.jpg" alt="Tempat Ketiga MMU Android Competition Trophy" loading="lazy" />
             </div>
           </div>
           <div>
-            <div class="trophy-title-text">Tempat Ketiga MMU Android</div>
-            <div class="trophy-desc-text">Multimedia University &amp; JPN Melaka (2024)</div>
+            <div class="trophy-title-text">Tempat Ketiga MMU Android Challenge</div>
+            <div class="trophy-desc-text">Multimedia University, BSTP KPM &amp; JPN Melaka (2023–2024)</div>
           </div>
         </div>
 
+        <!-- Trophy 3 -->
         <div class="trophy-tile">
           <div>
-            <span class="trophy-badge-pill">🏅 KELIMA KEBANGSAAN</span>
+            <span class="trophy-badge-pill">🏅 KELIMA KEBANGSAAN • NATIONAL LEVEL</span>
             <div class="trophy-photo-frame">
               <img src="./images/trophy_petah_madani_podcast.jpg" alt="Kelima Kebangsaan Beyond The Mic Trophy" loading="lazy" />
             </div>
           </div>
           <div>
             <div class="trophy-title-text">Kelima Kebangsaan Beyond The Mic</div>
-            <div class="trophy-desc-text">Petah KPM 2026 @ PICC Putrajaya (2026)</div>
+            <div class="trophy-desc-text">Kementerian Pendidikan Malaysia @ PICC Putrajaya (October 2026)</div>
           </div>
         </div>
       </div>
 
-      <!-- Verified Government Accreditation Banner (Full Width) -->
-      <div class="cert-banner-wide">
-        <div>
-          <div class="cert-badge-tag">★ VERIFIED GOVERNMENT ACCREDITATION</div>
-          <div class="cert-title-big">Sijil Kemahiran Malaysia (SKM) Tahap 3</div>
-          <div class="cert-meta-info">
-            IT System Support • Cert ID: <strong style="color: var(--orange-bright);">S103882102</strong> • JPK Kementerian Sumber Manusia
+      <!-- Additional Accolades Grid -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px;">
+        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 18px 22px; display: flex; align-items: center; gap: 16px;">
+          <div style="font-size: 24px;">🥈</div>
+          <div>
+            <div style="font-family: var(--font-body); font-weight: 700; color: #fff; font-size: 15px;">1st Runner-Up (2nd Place) — Web Technology</div>
+            <div style="font-family: var(--font-body); font-size: 13px; color: var(--slate-400);">KV Skills Competition • KVPJB (August 2024)</div>
           </div>
         </div>
-        <a class="btn" href="./sijil_skm3_jpk_official.pdf" target="_blank">
-          📄 Download Official SKM PDF
-        </a>
+
+        <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 18px 22px; display: flex; align-items: center; gap: 16px;">
+          <div style="font-size: 24px;">🎖️</div>
+          <div>
+            <div style="font-family: var(--font-body); font-weight: 700; color: #fff; font-size: 15px;">Consolation Prize — Web Technology</div>
+            <div style="font-family: var(--font-body); font-size: 13px; color: var(--slate-400);">KV Skills Competition • Johor Zone Level (July 2025)</div>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ============================================== -->
-    <!-- SECTION 5: INTERACTIVE UNIX SHELL              -->
+    <!-- SECTION 6: EDUCATIONAL ROADMAP (NEW)           -->
+    <!-- ============================================== -->
+    <section id="roadmap">
+      <div class="section-header-block">
+        <span class="section-tag"><span class="status-dot"></span> 06 // JOURNEY &amp; ROADMAP</span>
+        <h2 class="section-title">My vocational engineering roadmap at KVPJB.</h2>
+        <p class="section-desc">
+          A progression from hands-on lab cabling and hardware assembly to edge AI, national podiums, and upcoming 5-month industrial internship.
+        </p>
+      </div>
+
+      <div class="roadmap-list">
+        <!-- Node 1 -->
+        <div class="roadmap-node">
+          <div class="roadmap-marker"><div class="roadmap-marker-inner"></div></div>
+          <div class="roadmap-card">
+            <div class="roadmap-header">
+              <span class="roadmap-phase">SEMESTER 1 // HARDWARE &amp; NETWORKING ROOTS</span>
+              <span class="roadmap-date">July – Dec 2025</span>
+            </div>
+            <div class="roadmap-title">Building Hands-on Foundations at Pasir Gudang</div>
+            <p class="roadmap-desc">
+              Began Diploma Teknologi Komputeran at KVPJB. Mastered physical hardware diagnosis, assembled multi-PC lab setups, crimped Cat6 RJ-45 patch cables according to T568B standards, and simulated enterprise network topologies on Cisco Packet Tracer.
+            </p>
+            <div class="roadmap-tags">
+              <span class="tech-pill">Cat6 RJ-45 Crimping</span>
+              <span class="tech-pill">PC Diagnostics</span>
+              <span class="tech-pill">Cisco Packet Tracer</span>
+              <span class="tech-pill">C Programming</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node 2 -->
+        <div class="roadmap-node">
+          <div class="roadmap-marker"><div class="roadmap-marker-inner"></div></div>
+          <div class="roadmap-card">
+            <div class="roadmap-header">
+              <span class="roadmap-phase">SEMESTER 2 &amp; 3 // WEB SYSTEMS &amp; EDGE AI</span>
+              <span class="roadmap-date">2025 – Mid 2026</span>
+            </div>
+            <div class="roadmap-title">Competitive Full-Stack &amp; Embedded Prototyping</div>
+            <p class="roadmap-desc">
+              Won 1st Runner-Up in the college KV Skills Web Technology competition. Started prototyping SmartAttend with the ESP32-CAM module, developing Python Flask backend endpoints, and training custom YOLOv8 models on Google Colab GPUs. Appointed Head of Multimedia Bureau for MAKDIS KVPJB.
+            </p>
+            <div class="roadmap-tags">
+              <span class="tech-pill">KV Skills 2nd Place</span>
+              <span class="tech-pill">SmartAttend ESP32-CAM</span>
+              <span class="tech-pill">YOLOv8 Colab GPU</span>
+              <span class="tech-pill">MAKDIS Leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node 3 -->
+        <div class="roadmap-node">
+          <div class="roadmap-marker"><div class="roadmap-marker-inner"></div></div>
+          <div class="roadmap-card">
+            <div class="roadmap-header">
+              <span class="roadmap-phase">SEMESTER 4 // ACCREDITATIONS &amp; NATIONAL FINALS</span>
+              <span class="roadmap-date">Late 2026</span>
+            </div>
+            <div class="roadmap-title">SKM Level 3 Certification &amp; PICC Putrajaya Finals</div>
+            <p class="roadmap-desc">
+              Awarded official <strong>Sijil Kemahiran Malaysia (SKM) Tahap 3</strong> accreditation in Application Development. Represented Johor at the national level at PICC Putrajaya, earning Fifth Place in the Beyond The Mic podcast audio engineering challenge. Earned ICDL AI Essentials 2.0 and Cisco IT Essentials certifications with a cumulative CGPA of <strong>3.98 / 4.00</strong>.
+            </p>
+            <div class="roadmap-tags">
+              <span class="tech-pill">SKM Tahap 3 (S103882102)</span>
+              <span class="tech-pill">PICC 5th Place National</span>
+              <span class="tech-pill">ICDL AI Essentials 2.0</span>
+              <span class="tech-pill">CGPA 3.98</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node 4 -->
+        <div class="roadmap-node">
+          <div class="roadmap-marker" style="border-color: #10b981; box-shadow: 0 0 12px #10b981;">
+            <div class="roadmap-marker-inner" style="background: #10b981;"></div>
+          </div>
+          <div class="roadmap-card" style="border-color: rgba(16, 185, 129, 0.4);">
+            <div class="roadmap-header">
+              <span class="roadmap-phase" style="color: #10b981;">SEMESTER 5 // INDUSTRIAL INTERNSHIP (OJT)</span>
+              <span class="roadmap-date" style="color: #10b981; font-weight: 600;">February – June 2027</span>
+            </div>
+            <div class="roadmap-title">5-Month On-The-Job Training (OJT) Readiness</div>
+            <p class="roadmap-desc">
+              5 months of full-time industrial training. Ready to bring hands-on grit, rapid prototyping skills, and high dedication to software engineering, embedded IoT, edge vision, or IT systems infrastructure teams.
+            </p>
+            <div class="roadmap-tags">
+              <span class="tech-pill" style="border-color: #10b981; color: #10b981;">Full-Time 5-Month OJT</span>
+              <span class="tech-pill">Software Engineering</span>
+              <span class="tech-pill">Edge IoT / Embedded</span>
+              <span class="tech-pill">IT Support &amp; Networking</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 7: LEADERSHIP & WORKSHOPS (NEW)        -->
+    <!-- ============================================== -->
+    <section id="leadership">
+      <div class="section-header-block">
+        <span class="section-tag"><span class="status-dot"></span> 07 // LEADERSHIP &amp; ACTIVITIES</span>
+        <h2 class="section-title">Active student leadership and campus contributions.</h2>
+        <p class="section-desc">
+          Demonstrating communication, teamwork, and proactive organizational initiative beyond technical code.
+        </p>
+      </div>
+
+      <div class="leadership-grid">
+        <!-- Lead 1 -->
+        <div class="lead-card">
+          <div>
+            <span class="lead-role-tag">LEADERSHIP ROLE • SESSION 2026/2027</span>
+            <h4 class="lead-title">Ketua Biro Multimedia dan Dokumentasi</h4>
+            <p class="lead-desc">
+              <strong>Majlis Dakwah Islamiah Sekolah (MAKDIS), KVPJB</strong>. Directed multimedia production, photography, video capture, multi-microphone audio balancing, and digital media archiving for official college-wide events.
+            </p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 11.5px; color: var(--orange-bright);">
+            • Media Archiving • Stage Audio • Photography
+          </div>
+        </div>
+
+        <!-- Lead 2 -->
+        <div class="lead-card">
+          <div>
+            <span class="lead-role-tag">TECHNICAL WORKSHOP • MAY 2026</span>
+            <h4 class="lead-title">Program Pemantapan Pengaturcaraan JavaScript</h4>
+            <p class="lead-desc">
+              <strong>Jabatan Teknologi Maklumat, KVPJB</strong>. Participated in intensive JavaScript programming training covering ES6+ async/await, DOM events, REST API consumption, and modular design.
+            </p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 11.5px; color: var(--slate-400);">
+            • ES6+ • Asynchronous JS • DOM Manipulation
+          </div>
+        </div>
+
+        <!-- Lead 3 -->
+        <div class="lead-card">
+          <div>
+            <span class="lead-role-tag">AI INNOVATION WORKSHOP • JULY 2026</span>
+            <h4 class="lead-title">Bengkel dan Pertandingan "AI in Video Resume"</h4>
+            <p class="lead-desc">
+              <strong>Kolej Vokasional Perdagangan Johor Bahru</strong>. Explored modern generative AI tools, automated voice synthesis, and digital video presentation strategies for professional portfolios.
+            </p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 11.5px; color: var(--slate-400);">
+            • Generative AI • Video Presentation • Prompting
+          </div>
+        </div>
+
+        <!-- Lead 4 -->
+        <div class="lead-card">
+          <div>
+            <span class="lead-role-tag">CREATIVE WORKSHOP • JULY 2024</span>
+            <h4 class="lead-title">Final Cut Pro Workshop x Merdeka Vibes</h4>
+            <p class="lead-desc">
+              <strong>Majlis Perwakilan Pelajar (MPP), KVPJB</strong>. Practical training in non-linear timeline editing, multi-track audio balancing, color correction, and pacing for institutional media.
+            </p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 11.5px; color: var(--slate-400);">
+            • Final Cut Pro • Audio Mastering • Video Editing
+          </div>
+        </div>
+
+        <!-- Lead 5 -->
+        <div class="lead-card">
+          <div>
+            <span class="lead-role-tag">COMMITTEE ROLE • NOVEMBER 2024</span>
+            <h4 class="lead-title">AJK Kolej Kediaman (Residential College Committee)</h4>
+            <p class="lead-desc">
+              <strong>Kolej Vokasional Perdagangan Johor Bahru</strong>. Assisted in organizing and executing event logistics, stage lighting, and technical coordination for the Official Residential College Dinner.
+            </p>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 11.5px; color: var(--slate-400);">
+            • Event Logistics • Coordination • Stage Operations
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 8: ACADEMIC REFEREES (NEW)             -->
+    <!-- ============================================== -->
+    <section id="referees">
+      <div class="section-header-block">
+        <span class="section-tag"><span class="status-dot"></span> 08 // ACADEMIC REFEREES</span>
+        <h2 class="section-title">Verified academic advisors and lecturers.</h2>
+        <p class="section-desc">
+          Direct institutional contacts from Kolej Vokasional Perdagangan Johor Bahru available to verify my academic results, technical competency, and work ethic.
+        </p>
+      </div>
+
+      <div class="referees-grid">
+        <!-- Referee 1 -->
+        <div class="referee-card">
+          <div>
+            <span class="referee-badge">FINAL YEAR PROJECT MENTOR</span>
+            <div class="referee-name">Puan Nor'asikin binti Abu Bakar</div>
+            <div class="referee-dept">Pensyarah, Jabatan Teknologi Maklumat • KVPJB</div>
+            <div class="referee-role" style="margin-top: 14px;">
+              Supervised my SmartAttend facial biometric final-year project, evaluating algorithm design, hardware implementation, and documentation rigor.
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="font-family: var(--font-mono); font-size: 12.5px; color: var(--slate-300);">
+              ✉ <span style="color: var(--orange-bright);">g-56178128@moe-dl.edu.my</span>
+            </div>
+            <a class="btn nav-small secondary" href="mailto:g-56178128@moe-dl.edu.my">
+              ✉ Email Puan Nor'asikin
+            </a>
+          </div>
+        </div>
+
+        <!-- Referee 2 -->
+        <div class="referee-card">
+          <div>
+            <span class="referee-badge">ACADEMIC &amp; COURSEWORK ADVISOR</span>
+            <div class="referee-name">Puan Nurul Syaza binti Rosli</div>
+            <div class="referee-dept">Pensyarah, Jabatan Teknologi Maklumat • KVPJB</div>
+            <div class="referee-role" style="margin-top: 14px;">
+              Academic advisor overseeing coursework progression, database architecture modules, and vocational SKM Tahap 3 competence assessments.
+            </div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <div style="font-family: var(--font-mono); font-size: 12.5px; color: var(--slate-300);">
+              ✉ <span style="color: var(--orange-bright);">g-42015121@moe-dl.edu.my</span>
+            </div>
+            <a class="btn nav-small secondary" href="mailto:g-42015121@moe-dl.edu.my">
+              ✉ Email Puan Nurul Syaza
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 9: INTERACTIVE UNIX SHELL              -->
     <!-- ============================================== -->
     <section id="terminal">
       <div class="section-header-block">
-        <span class="section-tag"><span class="status-dot"></span> 05 // TERMINAL</span>
-        <h2 class="section-title">Interactive Terminal Console.</h2>
+        <span class="section-tag"><span class="status-dot"></span> 09 // INTERACTIVE TERMINAL</span>
+        <h2 class="section-title">Interactive Unix shell (MIRZA-OS 1.0 LTS).</h2>
         <p class="section-desc">
-          Feel free to query system info, run commands, or inspect candidate details directly in the browser.
+          Click any quick command chip below or type in the interactive prompt to explore system specifications and candidate records.
         </p>
       </div>
 
-      <div class="terminal-container-wide">
-        <div class="terminal-topbar">
+      <div class="terminal-console-deck">
+        <div class="terminal-header-bar">
           <div class="terminal-dots">
-            <span class="term-dot red"></span>
-            <span class="term-dot yellow"></span>
-            <span class="term-dot green"></span>
-            <span style="font-family: var(--font-mono); font-size: 12px; color: var(--cream); margin-left: 8px;">mirza@kvpjb:~$</span>
+            <div class="terminal-dot" style="background: #ef4444;"></div>
+            <div class="terminal-dot" style="background: #eab308;"></div>
+            <div class="terminal-dot" style="background: #22c55e;"></div>
           </div>
-          <span style="font-family: var(--font-mono); font-size: 11.5px; color: var(--slate-400);">bash v5.2</span>
+          <div class="terminal-title-center">mirza@kvpjb: ~ (bash 5.2)</div>
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--slate-400);">TTY1</div>
         </div>
 
         <div class="terminal-body" id="shell-output">
-          <div style="color: var(--slate-400); margin-bottom: 8px;">
-            *** Welcome to MIRZA-OS Terminal ***<br />
-            Type <span style="color: var(--orange-bright); font-weight: bold; cursor: pointer; text-decoration: underline;" onclick="runCommand('help')">help</span> or <span style="color: var(--orange-bright); font-weight: bold; cursor: pointer; text-decoration: underline;" onclick="runCommand('neofetch')">neofetch</span> to query candidate information.
-          </div>
+          <div>MIRZA-OS 1.0.0 LTS (Commodore PET 8296 Architecture)</div>
+          <div>Type <span style="color: var(--orange-bright); font-weight: bold;">"help"</span> or click the buttons below to list commands.</div>
+          <div style="color: var(--slate-400); margin-top: 6px;">---</div>
         </div>
 
-        <form class="terminal-input-row" onsubmit="event.preventDefault(); submitCommand();">
-          <span class="term-prompt">mirza@kvpjb:~$</span>
-          <input type="text" id="shell-input" class="term-input" autocomplete="off" spellcheck="false" placeholder="type 'help', 'about', 'neofetch'..." />
-        </form>
+        <div class="terminal-quick-chips">
+          <button class="cmd-chip" onclick="runCommand('help')">help</button>
+          <button class="cmd-chip" onclick="runCommand('about')">about</button>
+          <button class="cmd-chip" onclick="runCommand('projects')">projects</button>
+          <button class="cmd-chip" onclick="runCommand('skills')">skills</button>
+          <button class="cmd-chip" onclick="runCommand('certs')">certs</button>
+          <button class="cmd-chip" onclick="runCommand('awards')">awards</button>
+          <button class="cmd-chip" onclick="runCommand('roadmap')">roadmap</button>
+          <button class="cmd-chip" onclick="runCommand('leadership')">leadership</button>
+          <button class="cmd-chip" onclick="runCommand('refs')">refs</button>
+          <button class="cmd-chip" onclick="runCommand('ojt')">ojt</button>
+          <button class="cmd-chip" onclick="runCommand('neofetch')">neofetch</button>
+          <button class="cmd-chip" onclick="runCommand('clear')">clear</button>
+        </div>
 
-        <div class="terminal-quick-pills">
-          <span style="font-size: 11.5px; color: var(--slate-400); font-family: var(--font-mono);">Quick Commands:</span>
-          <button class="term-pill" onclick="runCommand('neofetch')">neofetch</button>
-          <button class="term-pill" onclick="runCommand('about')">about</button>
-          <button class="term-pill" onclick="runCommand('projects')">projects</button>
-          <button class="term-pill" onclick="runCommand('skills')">skills</button>
-          <button class="term-pill" onclick="runCommand('cgpa')">cgpa</button>
-          <button class="term-pill" onclick="runCommand('ojt')">ojt</button>
-          <button class="term-pill" onclick="runCommand('awards')">awards</button>
-          <button class="term-pill" onclick="runCommand('contact')">contact</button>
-          <button class="term-pill" onclick="runCommand('clear')" style="color: var(--slate-400);">clear</button>
+        <div class="terminal-input-row">
+          <span class="terminal-prompt-label">mirza@kvpjb:~$</span>
+          <input
+            type="text"
+            id="shell-input"
+            class="terminal-real-input"
+            placeholder="Type a command (e.g. projects, certs, ojt) and press Enter..."
+            onkeydown="if(event.key==='Enter') submitCommand()"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button class="btn nav-small" onclick="submitCommand()">Run</button>
         </div>
       </div>
     </section>
 
     <!-- ============================================== -->
-    <!-- SECTION 6: CONTACT & OJT INQUIRIES             -->
+    <!-- SECTION 10: CONTACT & OJT INQUIRIES            -->
     <!-- ============================================== -->
     <section id="contact">
       <div class="section-header-block">
-        <span class="section-tag"><span class="status-dot"></span> 06 // LET'S TALK</span>
-        <h2 class="section-title">Interested in working together?</h2>
+        <span class="section-tag"><span class="status-dot"></span> 10 // LET'S TALK</span>
+        <h2 class="section-title">Available for 5-month OJT starting February 2027.</h2>
         <p class="section-desc">
-          I'm actively available for technical interviews regarding the <strong>5-Month IT / Software Internship (February – June 2027)</strong>. Reach out directly below:
+          Seeking an industrial training role in Software Engineering, Edge AI / Computer Vision, or IT Systems Infrastructure. Available across Pasir Gudang, Johor Bahru, Greater KL, or remote.
         </p>
       </div>
 
-      <div class="contact-grid-wide">
-        <div class="contact-tile" onclick="copyText('mirzaaqmal22@gmail.com', 'Email address')">
-          <div class="contact-svg-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--orange-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="4" width="20" height="16" rx="2"/>
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-            </svg>
+      <div class="contact-cards-grid">
+        <!-- WhatsApp -->
+        <a class="contact-card-tactile" href="https://wa.me/60135788399" target="_blank" onclick="playBeep(650, 'sine', 0.06)">
+          <div class="contact-icon-box">💬</div>
+          <div>
+            <div class="contact-label-micro">DIRECT WHATSAPP</div>
+            <div class="contact-value-main">+60 13-578 8399</div>
           </div>
-          <div class="contact-label-small">DIRECT EMAIL</div>
-          <div class="contact-val-main">mirzaaqmal22@gmail.com</div>
-          <div class="contact-hint-sub">[Click to Copy]</div>
-        </div>
-
-        <div class="contact-tile" onclick="copyText('013-5788399', 'Phone number')">
-          <div class="contact-svg-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--orange-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-          </div>
-          <div class="contact-label-small">PHONE / WHATSAPP</div>
-          <div class="contact-val-main">013-5788399</div>
-          <div class="contact-hint-sub">[Click to Copy]</div>
-        </div>
-
-        <a class="contact-tile" href="https://www.linkedin.com/in/aqmal-raziq-3975b0346/" target="_blank">
-          <div class="contact-svg-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--orange-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-              <rect x="2" y="9" width="4" height="12"/>
-              <circle cx="4" cy="4" r="2"/>
-            </svg>
-          </div>
-          <div class="contact-label-small">LINKEDIN</div>
-          <div class="contact-val-main">aqmal-raziq-3975b0346</div>
-          <div class="contact-hint-sub">[Open Profile ↗]</div>
         </a>
 
-        <a class="contact-tile" href="https://github.com/mircrtierr" target="_blank">
-          <div class="contact-svg-icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--orange-bright)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
-              <path d="M9 18c-4.51 2-5-2-7-2"/>
-            </svg>
+        <!-- Email -->
+        <a class="contact-card-tactile" href="mailto:mirzaaqmal22@gmail.com" onclick="playBeep(650, 'sine', 0.06)">
+          <div class="contact-icon-box">✉️</div>
+          <div>
+            <div class="contact-label-micro">OFFICIAL EMAIL</div>
+            <div class="contact-value-main">mirzaaqmal22@gmail.com</div>
           </div>
-          <div class="contact-label-small">GITHUB</div>
-          <div class="contact-val-main">github.com/mircrtierr</div>
-          <div class="contact-hint-sub">[Open Repos ↗]</div>
+        </a>
+
+        <!-- LinkedIn -->
+        <a class="contact-card-tactile" href="https://www.linkedin.com/in/aqmal-raziq-3975b0346/" target="_blank" onclick="playBeep(650, 'sine', 0.06)">
+          <div class="contact-icon-box">💼</div>
+          <div>
+            <div class="contact-label-micro">LINKEDIN PROFILE</div>
+            <div class="contact-value-main">aqmal-raziq-3975b0346</div>
+          </div>
+        </a>
+
+        <!-- GitHub -->
+        <a class="contact-card-tactile" href="https://github.com/mircrtierr" target="_blank" onclick="playBeep(650, 'sine', 0.06)">
+          <div class="contact-icon-box">🐙</div>
+          <div>
+            <div class="contact-label-micro">GITHUB REPOSITORIES</div>
+            <div class="contact-value-main">github.com/mircrtierr</div>
+          </div>
         </a>
       </div>
 
-      <div style="text-align: center; margin-top: 28px;">
-        <a class="btn" href="mailto:mirzaaqmal22@gmail.com?subject=OJT%20Internship%20Offer%20-%20Muhammad%20Mirza%20Aqmal%20Raziq" style="padding: 13px 32px; font-size: 15.5px;">
-          ✉ Send Direct Email to Mirza
+      <!-- Action Row: Downloads & vCard -->
+      <div class="downloads-action-row">
+        <a class="btn" href="./assets/certificates/sijil_skm3_jpk_official.pdf" target="_blank">
+          📄 Download Official SKM 3 PDF
+        </a>
+        <a class="btn secondary" href="./assets/certificates/all_certificates.pdf" target="_blank">
+          📄 Download All Certificates (2.3 MB)
+        </a>
+        <a class="btn secondary" href="./Resume_Muhammad_Mirza_Aqmal_Raziq.html" target="_blank">
+          📋 View Web Resume
+        </a>
+        <a class="btn secondary" href="./Muhammad_Mirza_Aqmal_Raziq.vcf" download="Muhammad_Mirza_Aqmal_Raziq.vcf" onclick="showToast('vCard downloaded!')">
+          📇 Save Contact Card (vCard .vcf)
         </a>
       </div>
     </section>
@@ -1684,18 +2560,20 @@ const html = `<!DOCTYPE html>
       Muhammad Mirza Aqmal Raziq bin Mirza Affzard
     </div>
     <div>Diploma Teknologi Komputeran • Kolej Vokasional Perdagangan Johor Bahru (KVPJB)</div>
-    <div>Pasir Gudang, Johor, Malaysia • CGPA 3.98 • SKM Level 3: S103882102</div>
-    <div>5-Month OJT Internship Window: February – June 2027</div>
-    <div style="margin-top: 6px; font-size: 12px; color: var(--slate-500);">
-      Designed with retro computer soul &amp; modern developer craft.
+    <div>Pasir Gudang, Johor, Malaysia • Cumulative CGPA 3.98 / 4.00 • SKM Level 3: S103882102</div>
+    <div style="margin-top: 8px;">
+      <a href="#home">Back to Top ↑</a> • <a href="mailto:mirzaaqmal22@gmail.com">mirzaaqmal22@gmail.com</a> • <a href="https://github.com/mircrtierr" target="_blank">GitHub</a>
     </div>
   </footer>
 
-  <!-- Scripts: Tactile Audio, CLI Shell, Copy Helper, Watchdogs -->
+  <!-- Scripts -->
+  <script type="module" src="./assets/index-UlS8cB25.js"></script>
+
   <script>
-    // Audio Synthesizer
-    var audioOn = true;
+    // Audio Synthesizer (Web Audio API)
     var audioCtx = null;
+    var audioOn = true;
+
     function playBeep(freq, type, duration) {
       if (!audioOn) return;
       try {
@@ -1723,31 +2601,7 @@ const html = `<!DOCTYPE html>
       if (audioOn) playBeep(880, 'square', 0.1);
     }
 
-    // Accordion Toggle
-    function toggleAccordion(btn) {
-      playBeep(620, 'sine', 0.05);
-      var content = btn.nextElementSibling;
-      if (content.classList.contains('show')) {
-        content.classList.remove('show');
-        btn.innerHTML = btn.innerHTML.replace('[-]', '[+]');
-      } else {
-        content.classList.add('show');
-        btn.innerHTML = btn.innerHTML.replace('[+]', '[-]');
-      }
-    }
-
-    // Copy to clipboard helper
-    function copyText(text, label) {
-      playBeep(780, 'triangle', 0.08);
-      if (navigator.clipboard) {
-        navigator.clipboard.writeText(text).then(function() {
-          showToast(label + ' copied to clipboard!');
-        });
-      } else {
-        showToast(text);
-      }
-    }
-
+    // Toast helper
     function showToast(msg) {
       var toast = document.getElementById('toast');
       if (toast) {
@@ -1761,96 +2615,114 @@ const html = `<!DOCTYPE html>
     var commands = {
       help: function() {
         return [
-          'Available commands:',
-          '  about       - Short candidate profile and institution',
-          '  projects    - Summary of featured engineering projects',
-          '  skills      - Key hardware, AI, and networking competencies',
-          '  cgpa        - Academic results and transcript summary',
-          '  ojt         - 5-Month internship availability dates',
-          '  awards      - Competition achievements and state/national podiums',
-          '  skm         - Official Sijil Kemahiran Malaysia (SKM 3) info',
-          '  contact     - Phone, WhatsApp, email, and social links',
-          '  neofetch    - System specifications and candidate overview',
-          '  clear       - Clear terminal window'
+          'MIRZA-OS 1.0 LTS Shell Command Matrix:',
+          '  about       - Candidate background, institution &amp; specialization',
+          '  projects    - 5 featured projects with engineering breakdowns',
+          '  skills      - Full technology stack (AI, IoT, Web, Systems)',
+          '  certs       - Government &amp; international accreditations',
+          '  awards      - State and national competition podium finishes',
+          '  roadmap     - 4-Semester academic milestones &amp; OJT timeline',
+          '  leadership  - Student leadership &amp; institutional workshops',
+          '  refs        - Official academic referees and lecturers at KVPJB',
+          '  ojt         - 5-Month internship availability details',
+          '  neofetch    - System hardware and candidate dossier specifications',
+          '  clear       - Clear terminal console'
         ];
       },
       about: function() {
         return [
-          'NAME: Muhammad Mirza Aqmal Raziq bin Mirza Affzard',
-          'PROGRAM: Diploma Teknologi Komputeran (Final Year)',
-          'COLLEGE: Kolej Vokasional Perdagangan Johor Bahru (KVPJB)',
+          'CANDIDATE: Muhammad Mirza Aqmal Raziq bin Mirza Affzard',
+          'INSTITUTION: Kolej Vokasional Perdagangan Johor Bahru (KVPJB)',
+          'PROGRAM: Final Year Diploma Teknologi Komputeran',
+          'ACADEMIC CGPA: 3.98 / 4.00 (Cohort Top Performer)',
+          'ACCREDITATION: SKM Level 3 Certified (Cert ID: S103882102)',
           'LOCATION: Pasir Gudang, Johor, Malaysia',
-          'FOCUS: Edge IoT microcontrollers, FAISS vector embeddings, YOLOv8 vision, and Cisco networking.'
+          'MISSION: Building reliable edge IoT systems, computer vision models, and full-stack software.'
         ];
       },
       projects: function() {
         return [
-          '1. SmartAttend KVPJB (2024-2025): ESP32-CAM + InsightFace 512D + FAISS &lt;250ms biometric attendance station.',
-          '2. Lab Tool Vision Tracker (2024): Custom YOLOv8 model trained on 1,200 photos with 92.4% mAP.',
-          '3. Beyond The Mic Podcast (2026): Audio engineering & mastering (EBU R128) representing Johor at PICC Putrajaya.'
+          'FEATURED ENGINEERED PROJECTS:',
+          '1. SmartAttend KVPJB (2024-2025): ESP32-CAM + ArcFace 512D + FAISS &lt;250ms biometric roll-call.',
+          '2. Hardware Classifier (2024): Custom YOLOv8 trained on 1,200 photos with 92.4% mAP.',
+          '3. Beyond The Mic (2026): Audio broadcast mastering (EBU R128) representing Johor @ PICC Putrajaya.',
+          '4. KV Skills Web Tech (2024-2025): Full-stack vanilla PHP portal with PDO security (1st Runner-Up).',
+          '5. Academic Inventory System (2024): Java Swing JFrame desktop GUI with MariaDB JDBC transactions.'
         ];
       },
       skills: function() {
         return [
-          'HARDWARE: ESP32-CAM, Arduino C++, Sensor Interfacing, UART/I2C/SPI buses.',
-          'AI/VISION: Python 3, YOLOv8, FAISS Vector Index, InsightFace, OpenCV, PyTorch.',
-          'NETWORKING: Cisco CCNA (Routing/Switching), Cat6 RJ-45 Cabling, VLANs, Subnets.',
-          'SOFTWARE: JavaScript, HTML5/CSS3, SQLite, MySQL, Git/GitHub, DAW Audio.'
+          'TECHNICAL PROFICIENCY MATRIX:',
+          '• AI &amp; Vision: InsightFace ArcFace 512D, FAISS Vector Search, YOLOv8, PyTorch, OpenCV, Roboflow.',
+          '• Embedded &amp; IoT: ESP32-CAM, Arduino C++, Sensor Interfacing, UART/I2C/SPI, 3.3V LDO Power.',
+          '• Web &amp; Backend: Python Flask, PHP 8, Java Swing, MySQL, MariaDB, SQLite, JavaScript ES6+.',
+          '• Systems &amp; IT: SKM Tahap 3 Support, Cisco Packet Tracer, Cat6 Crimping, Linux/Bash, Audacity/OBS.'
         ];
       },
-      cgpa: function() {
+      certs: function() {
         return [
-          'ACADEMIC PERFORMANCE:',
-          '  Cumulative CGPA: 3.98 / 4.00',
-          '  Distinction: Anugerah Pengarah (Director\\'s List) Every Active Semester'
-        ];
-      },
-      ojt: function() {
-        return [
-          'INTERNSHIP AVAILABILITY:',
-          '  Duration: 5 Months (On-The-Job Training / OJT)',
-          '  Window: February 2027 – June 2027',
-          '  Preferred Roles: IT Support, Edge IoT / Microcontroller Dev, Junior Software / Python, Network Support.',
-          '  Location: Johor / Remote / Flexible'
+          'OFFICIAL CREDENTIALS &amp; ACCREDITATIONS:',
+          '• SKM Tahap 3: Application Development (NOSS: IT-010-3:2016) | ID: S103882102 (JPK)',
+          '• ICDL AI Essentials: Syllabus 2.0 (ICDL Asia, 5 Nov 2026)',
+          '• Cisco Networking Academy: IT Essentials (KVPJB, 11 Apr 2026)',
+          '• OpenAI Academy: AI Foundations, Autonomous Agents &amp; Applied AI'
         ];
       },
       awards: function() {
         return [
-          'PODIUM DISTINCTIONS:',
-          '  🥇 Johan (Champion) - Apps Ideation Challenge Johor 2023',
-          '  🥉 Tempat Ketiga - MMU Android App Challenge 2024',
-          '  🏅 Kelima Kebangsaan - Beyond The Mic Podcast Petah KPM 2026 @ PICC Putrajaya'
+          'COMPETITIVE PODIUM DISTINCTIONS:',
+          '🥇 Johan (Champion) - Apps Ideation Challenge Johor 2023 (State Level)',
+          '🥉 Tempat Ketiga - MMU Android App Challenge 2023-2024 (National Level)',
+          '🏅 Kelima Kebangsaan - Beyond The Mic Podcast 2026 @ PICC Putrajaya (National Level)',
+          '🥈 1st Runner-Up (2nd Place) - KV Skills Web Technology 2024 (College Level)',
+          '🎖️ Consolation Prize - KV Skills Web Technology 2025 (Johor Zone Level)'
         ];
       },
-      skm: function() {
+      roadmap: function() {
         return [
-          'GOVERNMENT ACCREDITATION:',
-          '  Certificate: Sijil Kemahiran Malaysia (SKM) Tahap 3',
-          '  Discipline: IT System Support',
-          '  Cert ID: S103882102',
-          '  Issuing Authority: JPK (Jabatan Pembangunan Kemahiran, Kementerian Sumber Manusia)'
+          'ACADEMIC &amp; VOCATIONAL MILESTONES:',
+          '• Sem 1 (Jul 2025): IT Systems Foundations, Cat6 RJ-45 Crimping, Cisco Packet Tracer, PC Assembly.',
+          '• Sem 2-3 (2025-2026): KV Skills Web Tech 2nd Place, SmartAttend Prototyping, YOLOv8 Training, MAKDIS Bureau Head.',
+          '• Sem 4 (Late 2026): SKM 3 Award, ICDL AI Essentials, National 5th Place @ PICC Putrajaya, CGPA 3.98.',
+          '• Sem 5 / OJT (Feb-Jun 2027): 5-Month Industrial Training readiness.'
         ];
       },
-      contact: function() {
+      leadership: function() {
         return [
-          'CONTACT INFORMATION:',
-          '  Email: mirzaaqmal22@gmail.com',
-          '  Phone / WhatsApp: +60 13-578 8399',
-          '  LinkedIn: https://www.linkedin.com/in/aqmal-raziq-3975b0346/',
-          '  GitHub: https://github.com/mircrtierr'
+          'CAMPUS LEADERSHIP &amp; WORKSHOPS:',
+          '• Ketua Biro Multimedia &amp; Dokumentasi, MAKDIS KVPJB (Session 2026/2027)',
+          '• Participant, Program Pemantapan Pengaturcaraan JavaScript (May 2026)',
+          '• Participant, Bengkel &amp; Pertandingan "AI in Video Resume" (July 2026)',
+          '• Participant, Final Cut Pro Workshop x Merdeka Vibes (July 2024)',
+          '• Committee Member, AJK Kolej Kediaman Annual Dinner (Nov 2024)'
+        ];
+      },
+      refs: function() {
+        return [
+          'ACADEMIC REFEREES (KOLEJ VOKASIONAL PERDAGANGAN JOHOR BAHRU):',
+          '1. Puan Nor\'asikin binti Abu Bakar (Final Year Project Mentor): g-56178128@moe-dl.edu.my',
+          '2. Puan Nurul Syaza binti Rosli (Academic &amp; Course Advisor): g-42015121@moe-dl.edu.my'
+        ];
+      },
+      ojt: function() {
+        return [
+          'INDUSTRIAL TRAINING (OJT) SPECIFICATION:',
+          '• Window: February 2027 – June 2027 (5 Months full-time)',
+          '• Target Roles: Junior Software Engineer, Edge IoT Developer, Computer Vision, IT Systems Support',
+          '• Location: Pasir Gudang / Johor Bahru / Greater Kuala Lumpur / Remote Hybrid'
         ];
       },
       neofetch: function() {
         return [
           '       .---.       mirza@kvpjb',
-          '      /     \\\\     -----------',
+          '      /     \\     -----------',
           '     | () () |     OS: MIRZA-OS 1.0 (Commodore PET 8296 Edition)',
-          '      \\\\  -  /     Host: Kolej Vokasional Perdagangan JB',
-          '       \\'---\\''     Kernel: Diploma Teknologi Komputeran',
-          '                   Uptime: Final Year (Graduating 2027)',
-          '                   CGPA: 3.98 / 4.00',
+          '      \\  -  /     Host: Kolej Vokasional Perdagangan JB',
+          '       \'---\''     Kernel: Diploma Teknologi Komputeran',
+          '                   Uptime: Final Year (OJT Ready Feb 2027)',
+          '                   Academic CGPA: 3.98 / 4.00 (Distinction)',
           '                   Accreditation: SKM Tahap 3 (S103882102)',
-          '                   Target: 5-Month OJT (Feb–June 2027)',
+          '                   Podiums: 5 State &amp; National Finishes',
           '                   Shell: bash 5.2 / retro-cli'
         ];
       }
@@ -1863,7 +2735,7 @@ const html = `<!DOCTYPE html>
       if (!output) return;
 
       var promptLine = document.createElement('div');
-      promptLine.innerHTML = '<span style=\"color: var(--orange-bright); font-weight: bold;\">mirza@kvpjb:~$</span> ' + cleanCmd;
+      promptLine.innerHTML = '<span style="color: var(--orange-bright); font-weight: bold;">mirza@kvpjb:~$</span> ' + cleanCmd;
       output.appendChild(promptLine);
 
       if (cleanCmd === 'clear') {
@@ -1881,7 +2753,7 @@ const html = `<!DOCTYPE html>
       } else {
         var errDiv = document.createElement('div');
         errDiv.style.color = '#ef4444';
-        errDiv.textContent = 'bash: command not found: ' + cleanCmd + '. Type \\'help\\' for available commands.';
+        errDiv.textContent = 'bash: command not found: ' + cleanCmd + '. Type \'help\' for available commands.';
         output.appendChild(errDiv);
       }
 
@@ -1947,4 +2819,4 @@ const html = `<!DOCTYPE html>
 `;
 
 fs.writeFileSync('index.html', html, 'utf8');
-console.log('Successfully generated humanized, polished retro portfolio! Size:', html.length);
+console.log('Successfully generated enriched, humanized master portfolio! Size:', html.length);
